@@ -345,6 +345,13 @@ Bibliography
     IEEE Signal Processing Magazine, vol. 29, no. 6, pp. 141-142.
     Nov. 2012
 
+.. [Des2026]
+    Deshpande, R., Kheirkhah, M., Rich, C., Harris, R., Raymond, J., Hoskinson,
+    E., Sathe, P., Berkley, A. J., Paul, S., Barch, B., Lidar, D. A., Müller, M.,
+    Aeppli, G., King, A. D., & Amin, M. H. (2026). Analog-Digital Quantum
+    Computing with Quantum Annealing Processors. (arXiv:2603.15534). arXiv.
+    `<https://doi.org/10.48550/arXiv.2603.15534>`_
+
 .. [Dic2013]
     N. G. Dickson et al.
     “Thermally assisted quantum annealing of a 16-qubit problem.”
@@ -461,6 +468,14 @@ Bibliography
     shift in position-neocognitron.
     IEICE Technical Report, A Vol 62 Num 10 pages 658--665
     1979
+
+.. [Gei2026]
+    Geim, A. A., Koyluoglu, N. U., Evered, S. J., Sahay, R., Li, S. H., Xu, M.,
+    Bluvstein, D., Gjonbalaj, N. O., Maskara, N., Kalinowski, M., Manovitz, T.,
+    Verresen, R., Yelin, S. F., Feldmeier, J., Greiner, M., Vuletic, V., &
+    Lukin, M. D. (2026). Engineering quantum criticality and dynamics on an
+    analog-digital simulator (arXiv:2602.18555). arXiv.
+    `<https://doi.org/10.48550/arXiv.2602.18555>`_
 
 .. [Gey1991]
     Geyer, Charles J
@@ -807,6 +822,13 @@ Bibliography
     "Predicting structured outputs."
     A Tutorial on Energy-Based Learning, MIT Press.
     2006.
+
+.. [Lee2026]
+    Lee, Y.-T., Kumaran, K., Pokharel, B., Scheie, A., Sarkis, C. L.,
+    Tennant, D. A., Humble, T., Schleife, A., Kandala, A., & Banerjee, A.
+    (2026). Benchmarking quantum simulation with neutron-scattering experiments
+    (arXiv:2603.15608). arXiv.
+    `<https://doi.org/10.48550/arXiv.2603.15608>`_
 
 .. [Ler2008]
     Le Roux, Nicolas and Bengio, Yoshua.
@@ -1201,6 +1223,13 @@ Bibliography
     "Restricted Boltzmann Machines for Collaborative Filtering."
     The International Machine Learning Society.
     2007.
+
+.. [Sat2026]
+    Sathe, P., Heinsdorf, N., Kheirkhah, M., Deshpande, R., Altomare, F., Berkley,
+    A. J., Dehn, M., Harris, R., Hoskinson, E., Paul, S., Poulin-Lamarre, G.,
+    Raymond, J., Rich, C., Amin, M. H., Franz, M., & King, A. D. (2026). Measuring
+    higher-order bulk topology in a programmable quantum simulator (arXiv:2610.16046).
+    arXiv. `<https://doi.org/10.48550/arXiv.2610.16046>`_
 
 .. [Sce2017]
     Scellier, Benjamin and Bengio, Yoshua.
