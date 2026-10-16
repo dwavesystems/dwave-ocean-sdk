@@ -10,6 +10,7 @@ Get Started with Quantum Computing
 
     quantum_annealing_intro
     gate_model_intro
+    analog_digital_intro
     workflow
     classical_intro
     quantum_solvers_intro
@@ -35,6 +36,12 @@ the |cloud| quantum cloud service.
         :link-type: ref
 
         The gate-model architecture for quantum computing.
+
+    .. grid-item-card:: :ref:`analog_digital_intro`
+        :link: analog_digital_intro
+        :link-type: ref
+
+        What analog-digital quantum computing is and how it works (alex's revision).
 
     .. grid-item-card:: :ref:`qpu_workflow`
         :link: qpu_workflow

@@ -1,0 +1,642 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.2" width="43.22mm" height="44.87mm" viewBox="0 0 4322 4487" preserveAspectRatio="xMidYMid" fill-rule="evenodd" stroke-width="28.222" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg" xmlns:ooo="http://xml.openoffice.org/svg/export" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:presentation="http://sun.com/xmlns/staroffice/presentation" xmlns:smil="http://www.w3.org/2001/SMIL20/" xmlns:anim="urn:oasis:names:tc:opendocument:xmlns:animation:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xml:space="preserve">
+ <defs class="ClipPathGroup">
+  <clipPath id="presentation_clip_path" clipPathUnits="userSpaceOnUse">
+   <rect x="0" y="0" width="4322" height="4487"/>
+  </clipPath>
+  <clipPath id="presentation_clip_path_shrink" clipPathUnits="userSpaceOnUse">
+   <rect x="4" y="4" width="4314" height="4479"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <font id="EmbeddedFont_1" horiz-adv-x="2048">
+   <font-face font-family="CMMI7 embedded" units-per-em="2048" font-weight="normal" font-style="italic" ascent="1852" descent="423"/>
+   <missing-glyph horiz-adv-x="2048" d="M 0,0 L 2047,0 2047,2047 0,2047 0,0 Z"/>
+   <glyph unicode="/" horiz-adv-x="874" d="M -116,-20 L 587,1484 745,1484 45,-20 -116,-20 Z"/>
+  </font>
+ </defs>
+ <defs>
+  <font id="EmbeddedFont_2" horiz-adv-x="2048">
+   <font-face font-family="CMR7 embedded" units-per-em="2048" font-weight="normal" font-style="normal" ascent="1879" descent="476"/>
+   <missing-glyph horiz-adv-x="2048" d="M 0,0 L 2047,0 2047,2047 0,2047 0,0 Z"/>
+   <glyph unicode=")" horiz-adv-x="477" d="M 164,1554 L 324,1554 C 424,1397 499,1243 549,1092 598,941 623,792 623,643 623,494 598,343 549,192 499,41 424,-113 324,-270 L 164,-270 C 253,-117 319,35 363,186 406,337 428,489 428,643 428,797 406,949 363,1099 319,1249 253,1401 164,1554 Z"/>
+   <glyph unicode="(" horiz-adv-x="477" d="M 635,1554 C 546,1401 479,1249 436,1099 393,949 371,797 371,643 371,489 393,337 437,186 480,35 546,-117 635,-270 L 475,-270 C 375,-113 300,41 251,192 201,343 176,494 176,643 176,792 201,941 250,1092 299,1243 374,1397 475,1554 L 635,1554 Z"/>
+  </font>
+ </defs>
+ <defs>
+  <font id="EmbeddedFont_3" horiz-adv-x="2048">
+   <font-face font-family="CMSY10 embedded" units-per-em="2048" font-weight="bold" font-style="italic" ascent="2011" descent="556"/>
+   <missing-glyph horiz-adv-x="2048" d="M 0,0 L 2047,0 2047,2047 0,2047 0,0 Z"/>
+   <glyph unicode="⟩" horiz-adv-x="927" d="M 833,600 L -4,-414 -71,-379 733,600 595,1579 686,1615 833,600 Z"/>
+   <glyph unicode="|" horiz-adv-x="239" d="M 176,1536 L 377,1536 377,-512 176,-512 176,1536 Z"/>
+  </font>
+ </defs>
+ <defs>
+  <font id="EmbeddedFont_4" horiz-adv-x="2048">
+   <font-face font-family="CMSY5 embedded" units-per-em="2048" font-weight="normal" font-style="italic" ascent="1852" descent="423"/>
+   <missing-glyph horiz-adv-x="2048" d="M 0,0 L 2047,0 2047,2047 0,2047 0,0 Z"/>
+   <glyph unicode="∗" horiz-adv-x="980" d="M 716,147 L 881,528 497,305 467,434 867,592 574,750 692,879 925,655 1018,1036 1167,1036 1001,655 1386,879 1419,752 1016,592 1311,434 1191,305 957,528 865,147 716,147 Z"/>
+  </font>
+ </defs>
+ <defs>
+  <font id="EmbeddedFont_5" horiz-adv-x="2048">
+   <font-face font-family="CMSY7 embedded" units-per-em="2048" font-weight="normal" font-style="italic" ascent="1852" descent="423"/>
+   <missing-glyph horiz-adv-x="2048" d="M 0,0 L 2047,0 2047,2047 0,2047 0,0 Z"/>
+   <glyph unicode="∗" horiz-adv-x="980" d="M 716,147 L 881,528 497,305 467,434 867,592 574,750 692,879 925,655 1018,1036 1167,1036 1001,655 1386,879 1419,752 1016,592 1311,434 1191,305 957,528 865,147 716,147 Z"/>
+  </font>
+ </defs>
+ <defs>
+  <font id="EmbeddedFont_6" horiz-adv-x="2048">
+   <font-face font-family="MSBM7 embedded" units-per-em="2048" font-weight="normal" font-style="normal" ascent="1879" descent="476"/>
+   <missing-glyph horiz-adv-x="2048" d="M 0,0 L 2047,0 2047,2047 0,2047 0,0 Z"/>
+   <glyph unicode="ℏ" horiz-adv-x="1139" d="M 392,1556 L 577,1556 532,1322 929,1446 943,1349 511,1213 459,946 C 572,1080 706,1147 860,1147 989,1147 1078,1107 1129,1028 1179,948 1189,831 1159,676 L 1028,0 844,0 974,670 C 1015,881 953,987 788,987 689,987 604,955 535,892 465,829 419,742 398,633 L 275,0 90,0 313,1151 104,1085 90,1184 335,1260 392,1556 Z"/>
+  </font>
+ </defs>
+ <defs>
+  <font id="EmbeddedFont_7" horiz-adv-x="2048">
+   <font-face font-family="TeXGyreHeros-Bold-Identity-H embedded" units-per-em="2048" font-weight="normal" font-style="normal" ascent="2249" descent="635"/>
+   <missing-glyph horiz-adv-x="2048" d="M 0,0 L 2047,0 2047,2047 0,2047 0,0 Z"/>
+   <glyph unicode="t" horiz-adv-x="795" d="M 614,1466 L 614,1062 838,1062 838,764 614,764 614,388 C 614,343 618,313 627,298 640,275 664,264 697,264 727,264 769,273 823,290 L 853,9 C 752,-13 658,-24 571,-24 470,-24 395,-11 347,15 299,41 264,80 241,133 218,186 206,272 206,390 L 206,764 56,764 56,1062 206,1062 206,1257 614,1466 Z"/>
+   <glyph unicode="o" horiz-adv-x="1244" d="M 73,528 C 73,690 128,824 237,929 346,1034 494,1086 680,1086 893,1086 1053,1024 1162,901 1249,802 1293,679 1293,534 1293,371 1239,237 1131,133 1022,28 872,-24 681,-24 510,-24 372,19 267,106 138,213 73,354 73,528 Z M 481,529 C 481,434 500,364 539,319 577,274 625,251 683,251 742,251 790,273 828,318 865,363 884,434 884,533 884,625 865,694 827,739 789,784 742,806 686,806 627,806 578,783 539,738 500,692 481,622 481,529 Z"/>
+   <glyph unicode="n" horiz-adv-x="1139" d="M 123,1062 L 502,1062 502,889 C 559,960 616,1010 674,1041 732,1071 803,1086 886,1086 999,1086 1087,1053 1151,986 1214,919 1246,815 1246,675 L 1246,0 837,0 837,584 C 837,651 825,698 800,726 775,753 741,767 696,767 647,767 607,748 576,711 545,674 530,607 530,510 L 530,0 123,0 123,1062 Z"/>
+   <glyph unicode="m" horiz-adv-x="1826" d="M 126,1062 L 506,1062 506,907 C 561,972 616,1018 672,1045 727,1072 795,1086 874,1086 958,1086 1025,1071 1075,1041 1124,1011 1165,966 1196,907 1260,976 1318,1024 1371,1049 1423,1074 1488,1086 1566,1086 1679,1086 1768,1052 1832,985 1896,917 1928,811 1928,667 L 1928,0 1520,0 1520,605 C 1520,653 1511,689 1492,712 1465,749 1431,767 1390,767 1343,767 1304,750 1275,715 1246,680 1231,625 1231,548 L 1231,0 823,0 823,585 C 823,632 820,663 815,680 806,707 791,728 770,745 748,761 723,769 695,769 648,769 609,751 579,716 549,681 534,623 534,542 L 534,0 126,0 126,1062 Z"/>
+   <glyph unicode="l" horiz-adv-x="425" d="M 137,1466 L 545,1466 545,0 137,0 137,1466 Z"/>
+   <glyph unicode="i" horiz-adv-x="425" d="M 138,1466 L 545,1466 545,1189 138,1189 138,1466 Z M 138,1062 L 545,1062 545,0 138,0 138,1062 Z"/>
+   <glyph unicode="g" horiz-adv-x="1192" d="M 862,1062 L 1243,1062 1243,59 1244,12 C 1244,-55 1230,-118 1202,-178 1173,-239 1136,-288 1089,-325 1042,-362 982,-389 910,-406 837,-423 754,-431 661,-431 448,-431 301,-399 222,-335 142,-271 102,-185 102,-78 102,-65 103,-47 104,-24 L 499,-69 C 509,-106 524,-131 545,-145 575,-166 613,-176 658,-176 717,-176 761,-160 790,-129 819,-98 833,-43 833,35 L 833,196 C 793,149 753,114 713,93 650,60 583,43 510,43 368,43 253,105 166,229 104,317 73,433 73,578 73,743 113,869 193,956 273,1043 378,1086 507,1086 590,1086 658,1072 712,1044 765,1016 815,970 862,905 L 862,1062 Z M 479,547 C 479,470 495,414 528,377 561,340 604,321 657,321 708,321 750,340 785,379 819,417 836,475 836,552 836,629 818,689 782,730 746,771 702,791 650,791 598,791 557,772 526,735 495,697 479,634 479,547 Z"/>
+   <glyph unicode="e" horiz-adv-x="1244" d="M 1302,430 L 486,430 C 493,365 511,316 539,284 578,238 630,215 693,215 733,215 771,225 807,245 829,258 853,280 878,312 L 1279,275 C 1218,168 1144,92 1057,46 970,-1 846,-24 684,-24 543,-24 433,-4 352,36 271,75 205,138 152,225 99,311 72,412 72,529 72,695 125,829 232,932 338,1035 485,1086 672,1086 824,1086 944,1063 1032,1017 1120,971 1187,904 1233,817 1279,730 1302,616 1302,476 L 1302,430 Z M 888,625 C 880,704 859,760 825,794 790,828 745,845 689,845 624,845 573,819 534,768 509,736 494,688 487,625 L 888,625 Z"/>
+   <glyph unicode="d" horiz-adv-x="1192" d="M 1241,1466 L 1241,0 860,0 860,157 C 807,90 758,45 714,22 655,-9 590,-24 518,-24 373,-24 263,31 187,141 110,251 72,385 72,542 72,718 114,853 199,946 283,1039 390,1086 520,1086 583,1086 641,1075 693,1054 744,1033 790,1001 830,958 L 830,1466 1241,1466 Z M 833,534 C 833,617 815,680 780,721 745,762 700,782 646,782 599,782 559,762 527,723 495,684 479,618 479,525 479,438 496,375 529,335 562,294 602,274 651,274 703,274 746,294 781,335 816,376 833,442 833,534 Z"/>
+   <glyph unicode="a" horiz-adv-x="1244" d="M 494,718 L 105,759 C 120,827 141,881 169,920 196,959 236,992 288,1021 325,1042 377,1058 442,1069 507,1080 578,1086 654,1086 776,1086 874,1079 948,1066 1022,1052 1084,1023 1133,980 1168,950 1195,908 1215,853 1235,798 1245,745 1245,695 L 1245,226 C 1245,176 1248,137 1255,109 1261,80 1275,44 1296,0 L 914,0 C 899,27 889,48 884,63 879,77 875,99 870,130 817,79 764,42 711,20 639,-9 555,-24 460,-24 333,-24 237,5 172,64 106,123 73,195 73,281 73,362 97,428 144,480 191,532 279,571 406,596 559,627 658,648 703,661 748,673 796,689 847,709 847,759 837,794 816,814 795,834 759,844 707,844 640,844 590,833 557,812 531,795 510,764 494,718 Z M 847,504 C 791,484 733,466 672,451 589,429 537,407 515,386 492,364 481,339 481,311 481,279 492,253 515,233 537,212 570,202 613,202 658,202 701,213 740,235 779,257 806,284 823,316 839,347 847,388 847,439 L 847,504 Z"/>
+   <glyph unicode="A" horiz-adv-x="1615" d="M 1051,242 L 537,242 466,0 3,0 554,1466 1048,1466 1599,0 1125,0 1051,242 Z M 957,559 L 796,1086 635,559 957,559 Z"/>
+   <glyph unicode="-" horiz-adv-x="610" d="M 45,692 L 637,692 637,377 45,377 45,692 Z"/>
+   <glyph unicode=" " horiz-adv-x="688"/>
+  </font>
+ </defs>
+ <defs>
+  <font id="EmbeddedFont_8" horiz-adv-x="2048">
+   <font-face font-family="TeXGyreHeros-Italic-Identity-H embedded" units-per-em="2048" font-weight="normal" font-style="italic" ascent="1852" descent="423"/>
+   <missing-glyph horiz-adv-x="2048" d="M 0,0 L 2047,0 2047,2047 0,2047 0,0 Z"/>
+   <glyph unicode="t" horiz-adv-x="557" d="M 275,-20 C 218,-20 174,-3 142,31 109,65 93,110 93,166 93,203 98,246 108,296 L 234,951 109,951 135,1082 262,1082 367,1324 487,1324 440,1082 640,1082 614,951 414,951 289,306 C 281,266 277,234 277,211 277,152 307,123 367,123 395,123 428,128 467,137 L 448,4 C 382,-12 324,-20 275,-20 Z"/>
+   <glyph unicode="s" horiz-adv-x="1006" d="M 907,317 C 907,209 866,126 783,68 700,9 581,-20 425,-20 309,-20 217,0 149,39 80,78 32,139 5,223 L 152,279 C 174,220 208,178 255,151 301,124 363,111 441,111 536,111 609,127 658,160 707,192 732,239 732,301 732,342 715,377 681,405 647,432 575,463 465,497 380,525 316,552 273,579 230,606 198,637 175,673 152,708 141,750 141,797 141,894 180,968 257,1021 334,1073 443,1099 584,1099 820,1099 953,1014 982,844 L 819,819 C 804,872 777,910 736,933 695,956 641,968 572,968 489,968 426,955 382,929 337,902 315,865 315,817 315,789 322,765 336,746 350,727 370,710 397,695 423,680 484,657 579,627 664,600 728,573 771,546 814,519 847,486 871,449 895,412 907,368 907,317 Z"/>
+   <glyph unicode="i" horiz-adv-x="478" d="M 287,1312 L 321,1484 501,1484 467,1312 287,1312 Z M 33,0 L 243,1082 423,1082 212,0 33,0 Z"/>
+   <glyph unicode="e" horiz-adv-x="1033" d="M 256,503 C 252,480 249,442 247,390 247,301 269,233 314,186 358,139 425,115 514,115 579,115 637,131 690,163 743,195 784,239 813,294 L 951,231 C 902,144 841,80 766,40 691,0 600,-20 493,-20 359,-20 255,17 181,92 106,166 69,270 69,405 69,539 93,659 140,766 187,872 254,955 340,1014 426,1073 523,1102 630,1102 767,1102 873,1068 949,999 1025,930 1063,833 1063,708 1063,638 1055,570 1039,503 L 256,503 Z M 880,641 L 884,713 C 884,796 863,859 820,903 777,947 715,969 634,969 545,969 470,941 409,884 348,827 305,746 280,641 L 880,641 Z"/>
+   <glyph unicode="H" horiz-adv-x="1456" d="M 1021,0 L 1148,653 381,653 254,0 63,0 337,1409 528,1409 412,813 1179,813 1295,1409 1481,1409 1207,0 1021,0 Z"/>
+  </font>
+ </defs>
+ <defs>
+  <font id="EmbeddedFont_9" horiz-adv-x="2048">
+   <font-face font-family="TeXGyreHeros-Regular-Identity-H embedded" units-per-em="2048" font-weight="normal" font-style="normal" ascent="1879" descent="476"/>
+   <missing-glyph horiz-adv-x="2048" d="M 0,0 L 2047,0 2047,2047 0,2047 0,0 Z"/>
+   <glyph unicode="–" horiz-adv-x="848" d="M 100,633 L 924,633 924,489 100,489 100,633 Z"/>
+   <glyph unicode="y" horiz-adv-x="1112" d="M 659,-104 C 607,-237 556,-324 507,-365 458,-406 392,-426 309,-426 L 162,-426 162,-272 270,-272 C 321,-272 360,-260 388,-236 416,-212 447,-155 481,-66 L 514,18 61,1120 256,1120 606,244 956,1120 1151,1120 659,-104 Z"/>
+   <glyph unicode="v" horiz-adv-x="1112" d="M 61,1120 L 256,1120 606,180 956,1120 1151,1120 731,0 481,0 61,1120 Z"/>
+   <glyph unicode="u" horiz-adv-x="954" d="M 174,442 L 174,1120 358,1120 358,449 C 358,343 379,264 420,211 461,158 523,131 606,131 705,131 784,163 842,226 899,289 928,376 928,485 L 928,1120 1112,1120 1112,0 928,0 928,172 C 883,104 832,54 773,21 714,-12 645,-29 567,-29 438,-29 341,11 274,91 207,171 174,288 174,442 Z"/>
+   <glyph unicode="t" horiz-adv-x="715" d="M 375,1438 L 375,1120 754,1120 754,977 375,977 375,369 C 375,278 388,219 413,193 438,167 488,154 565,154 L 754,154 754,0 565,0 C 423,0 325,27 271,80 217,133 190,229 190,369 L 190,977 55,977 55,1120 190,1120 190,1438 375,1438 Z"/>
+   <glyph unicode="s" horiz-adv-x="874" d="M 907,1087 L 907,913 C 855,940 801,960 745,973 689,986 631,993 571,993 480,993 411,979 366,951 320,923 297,881 297,825 297,782 313,749 346,725 379,700 444,677 543,655 L 606,641 C 737,613 830,574 885,523 940,472 967,400 967,309 967,205 926,123 844,62 761,1 648,-29 504,-29 444,-29 382,-23 317,-11 252,0 183,18 111,41 L 111,231 C 179,196 246,169 312,152 378,134 443,125 508,125 595,125 661,140 708,170 755,199 778,241 778,295 778,345 761,383 728,410 694,437 620,462 506,487 L 442,502 C 328,526 246,563 195,613 144,662 119,730 119,817 119,922 156,1004 231,1061 306,1118 412,1147 549,1147 617,1147 681,1142 741,1132 801,1122 856,1107 907,1087 Z"/>
+   <glyph unicode="r" horiz-adv-x="663" d="M 842,948 C 821,960 799,969 775,975 750,980 723,983 694,983 590,983 510,949 455,882 399,814 371,717 371,590 L 371,0 186,0 186,1120 371,1120 371,946 C 410,1014 460,1065 522,1098 584,1131 659,1147 748,1147 761,1147 775,1146 790,1145 805,1143 822,1140 841,1137 L 842,948 Z"/>
+   <glyph unicode="p" horiz-adv-x="1007" d="M 371,168 L 371,-426 186,-426 186,1120 371,1120 371,950 C 410,1017 459,1066 518,1099 577,1131 647,1147 729,1147 865,1147 976,1093 1061,985 1146,877 1188,735 1188,559 1188,383 1146,241 1061,133 976,25 865,-29 729,-29 647,-29 577,-13 518,20 459,52 410,101 371,168 Z M 997,559 C 997,694 969,801 914,878 858,955 781,993 684,993 587,993 510,955 455,878 399,801 371,694 371,559 371,424 399,318 455,241 510,164 587,125 684,125 781,125 858,164 914,241 969,318 997,424 997,559 Z"/>
+   <glyph unicode="o" horiz-adv-x="1033" d="M 627,991 C 528,991 450,953 393,876 336,799 307,693 307,559 307,425 336,320 393,243 450,166 528,127 627,127 725,127 803,166 860,243 917,320 946,426 946,559 946,692 917,797 860,875 803,952 725,991 627,991 Z M 627,1147 C 787,1147 913,1095 1004,991 1095,887 1141,743 1141,559 1141,376 1095,232 1004,128 913,23 787,-29 627,-29 466,-29 341,23 250,128 159,232 113,376 113,559 113,743 159,887 250,991 341,1095 466,1147 627,1147 Z"/>
+   <glyph unicode="n" horiz-adv-x="954" d="M 1124,676 L 1124,0 940,0 940,670 C 940,776 919,855 878,908 837,961 775,987 692,987 593,987 514,955 457,892 400,829 371,742 371,633 L 371,0 186,0 186,1120 371,1120 371,946 C 415,1013 467,1064 527,1097 586,1130 655,1147 733,1147 862,1147 959,1107 1025,1028 1091,948 1124,831 1124,676 Z"/>
+   <glyph unicode="m" horiz-adv-x="1642" d="M 1065,905 C 1111,988 1166,1049 1230,1088 1294,1127 1369,1147 1456,1147 1573,1147 1663,1106 1726,1025 1789,943 1821,827 1821,676 L 1821,0 1636,0 1636,670 C 1636,777 1617,857 1579,909 1541,961 1483,987 1405,987 1310,987 1234,955 1179,892 1124,829 1096,742 1096,633 L 1096,0 911,0 911,670 C 911,778 892,858 854,910 816,961 757,987 678,987 584,987 509,955 454,892 399,828 371,742 371,633 L 371,0 186,0 186,1120 371,1120 371,946 C 413,1015 463,1065 522,1098 581,1131 650,1147 731,1147 812,1147 882,1126 939,1085 996,1044 1038,984 1065,905 Z"/>
+   <glyph unicode="l" horiz-adv-x="212" d="M 193,1556 L 377,1556 377,0 193,0 193,1556 Z"/>
+   <glyph unicode="i" horiz-adv-x="212" d="M 193,1120 L 377,1120 377,0 193,0 193,1120 Z M 193,1556 L 377,1556 377,1323 193,1323 193,1556 Z"/>
+   <glyph unicode="g" horiz-adv-x="1006" d="M 930,573 C 930,706 903,810 848,883 793,956 715,993 616,993 517,993 441,956 386,883 331,810 303,706 303,573 303,440 331,337 386,264 441,191 517,154 616,154 715,154 793,191 848,264 903,337 930,440 930,573 Z M 1114,139 C 1114,-52 1072,-193 987,-286 902,-379 773,-426 598,-426 533,-426 472,-421 415,-411 358,-402 302,-387 248,-367 L 248,-188 C 302,-217 355,-239 408,-253 461,-267 514,-274 569,-274 690,-274 780,-242 840,-179 900,-116 930,-21 930,106 L 930,197 C 892,131 843,82 784,49 725,16 654,0 571,0 434,0 323,52 239,157 155,262 113,400 113,573 113,746 155,885 239,990 323,1095 434,1147 571,1147 654,1147 725,1131 784,1098 843,1065 892,1016 930,950 L 930,1120 1114,1120 1114,139 Z"/>
+   <glyph unicode="e" horiz-adv-x="1059" d="M 1151,606 L 1151,516 305,516 C 313,389 351,293 420,227 488,160 583,127 705,127 776,127 844,136 911,153 977,170 1043,196 1108,231 L 1108,57 C 1042,29 974,8 905,-7 836,-22 765,-29 694,-29 515,-29 374,23 270,127 165,231 113,372 113,549 113,732 163,878 262,986 361,1093 494,1147 662,1147 813,1147 932,1099 1020,1002 1107,905 1151,773 1151,606 Z M 967,660 C 966,761 938,841 883,901 828,961 755,991 664,991 561,991 479,962 418,904 356,846 320,764 311,659 L 967,660 Z"/>
+   <glyph unicode="d" horiz-adv-x="1006" d="M 930,950 L 930,1556 1114,1556 1114,0 930,0 930,168 C 891,101 843,52 784,20 725,-13 654,-29 571,-29 436,-29 326,25 241,133 156,241 113,383 113,559 113,735 156,877 241,985 326,1093 436,1147 571,1147 654,1147 725,1131 784,1099 843,1066 891,1017 930,950 Z M 303,559 C 303,424 331,318 387,241 442,164 519,125 616,125 713,125 790,164 846,241 902,318 930,424 930,559 930,694 902,801 846,878 790,955 713,993 616,993 519,993 442,955 387,878 331,801 303,694 303,559 Z"/>
+   <glyph unicode="b" horiz-adv-x="1007" d="M 997,559 C 997,694 969,801 914,878 858,955 781,993 684,993 587,993 510,955 455,878 399,801 371,694 371,559 371,424 399,318 455,241 510,164 587,125 684,125 781,125 858,164 914,241 969,318 997,424 997,559 Z M 371,950 C 410,1017 459,1066 518,1099 577,1131 647,1147 729,1147 865,1147 976,1093 1061,985 1146,877 1188,735 1188,559 1188,383 1146,241 1061,133 976,25 865,-29 729,-29 647,-29 577,-13 518,20 459,52 410,101 371,168 L 371,0 186,0 186,1556 371,1556 371,950 Z"/>
+   <glyph unicode="a" horiz-adv-x="953" d="M 702,563 C 553,563 450,546 393,512 336,478 307,420 307,338 307,273 329,221 372,183 415,144 473,125 547,125 649,125 731,161 793,234 854,306 885,402 885,522 L 885,563 702,563 Z M 1069,639 L 1069,0 885,0 885,170 C 843,102 791,52 728,20 665,-13 589,-29 498,-29 383,-29 292,3 225,68 157,132 123,218 123,326 123,452 165,547 250,611 334,675 460,707 627,707 L 885,707 885,725 C 885,810 857,875 802,922 746,968 668,991 567,991 503,991 441,983 380,968 319,953 261,930 205,899 L 205,1069 C 272,1095 338,1115 401,1128 464,1141 526,1147 586,1147 748,1147 869,1105 949,1021 1029,937 1069,810 1069,639 Z"/>
+   <glyph unicode="T" horiz-adv-x="1297" d="M -6,1493 L 1257,1493 1257,1323 727,1323 727,0 524,0 524,1323 -6,1323 -6,1493 Z"/>
+   <glyph unicode="0" horiz-adv-x="1033" d="M 651,1360 C 547,1360 469,1309 417,1207 364,1104 338,950 338,745 338,540 364,387 417,285 469,182 547,131 651,131 756,131 834,182 887,285 939,387 965,540 965,745 965,950 939,1104 887,1207 834,1309 756,1360 651,1360 Z M 651,1520 C 818,1520 946,1454 1035,1322 1123,1189 1167,997 1167,745 1167,494 1123,302 1035,170 946,37 818,-29 651,-29 484,-29 356,37 268,170 179,302 135,494 135,745 135,997 179,1189 268,1322 356,1454 484,1520 651,1520 Z"/>
+   <glyph unicode="-" horiz-adv-x="557" d="M 100,643 L 639,643 639,479 100,479 100,643 Z"/>
+   <glyph unicode=" " horiz-adv-x="635"/>
+  </font>
+ </defs>
+ <defs class="TextShapeIndex">
+  <g ooo:slide="id1" ooo:id-list="id3 id4 id5 id6 id7 id8 id9 id10 id11 id12 id13 id14 id15 id16 id17 id18 id19 id20 id21 id22 id23 id24 id25 id26 id27 id28 id29 id30 id31 id32 id33 id34 id35 id36 id37 id38 id39 id40 id41 id42 id43 id44 id45 id46 id47 id48 id49 id50 id51 id52 id53 id54 id55 id56 id57 id58 id59 id60 id61 id62 id63 id64 id65 id66 id67 id68 id69 id70 id71 id72 id73 id74 id75 id76 id77"/>
+ </defs>
+ <defs class="EmbeddedBulletChars">
+  <g id="bullet-char-template-57356" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 580,1141 L 1163,571 580,0 -4,571 580,1141 Z"/>
+  </g>
+  <g id="bullet-char-template-57354" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 8,1128 L 1137,1128 1137,0 8,0 8,1128 Z"/>
+  </g>
+  <g id="bullet-char-template-10146" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 174,0 L 602,739 174,1481 1456,739 174,0 Z M 1358,739 L 309,1346 659,739 1358,739 Z"/>
+  </g>
+  <g id="bullet-char-template-10132" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 2015,739 L 1276,0 717,0 1260,543 174,543 174,936 1260,936 717,1481 1274,1481 2015,739 Z"/>
+  </g>
+  <g id="bullet-char-template-10007" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 0,-2 C -7,14 -16,27 -25,37 L 356,567 C 262,823 215,952 215,954 215,979 228,992 255,992 264,992 276,990 289,987 310,991 331,999 354,1012 L 381,999 492,748 772,1049 836,1024 860,1049 C 881,1039 901,1025 922,1006 886,937 835,863 770,784 769,783 710,716 594,584 L 774,223 C 774,196 753,168 711,139 L 727,119 C 717,90 699,76 672,76 641,76 570,178 457,381 L 164,-76 C 142,-110 111,-127 72,-127 30,-127 9,-110 8,-76 1,-67 -2,-52 -2,-32 -2,-23 -1,-13 0,-2 Z"/>
+  </g>
+  <g id="bullet-char-template-10004" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 285,-33 C 182,-33 111,30 74,156 52,228 41,333 41,471 41,549 55,616 82,672 116,743 169,778 240,778 293,778 328,747 346,684 L 369,508 C 377,444 397,411 428,410 L 1163,1116 C 1174,1127 1196,1133 1229,1133 1271,1133 1292,1118 1292,1087 L 1292,965 C 1292,929 1282,901 1262,881 L 442,47 C 390,-6 338,-33 285,-33 Z"/>
+  </g>
+  <g id="bullet-char-template-9679" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 813,0 C 632,0 489,54 383,161 276,268 223,411 223,592 223,773 276,916 383,1023 489,1130 632,1184 813,1184 992,1184 1136,1130 1245,1023 1353,916 1407,772 1407,592 1407,412 1353,268 1245,161 1136,54 992,0 813,0 Z"/>
+  </g>
+  <g id="bullet-char-template-8226" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 346,457 C 273,457 209,483 155,535 101,586 74,649 74,723 74,796 101,859 155,911 209,963 273,989 346,989 419,989 480,963 531,910 582,859 608,796 608,723 608,648 583,586 532,535 482,483 420,457 346,457 Z"/>
+  </g>
+  <g id="bullet-char-template-8211" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M -4,459 L 1135,459 1135,606 -4,606 -4,459 Z"/>
+  </g>
+  <g id="bullet-char-template-61548" transform="scale(0.00048828125,-0.00048828125)">
+   <path d="M 173,740 C 173,903 231,1043 346,1159 462,1274 601,1332 765,1332 928,1332 1067,1274 1183,1159 1299,1043 1357,903 1357,740 1357,577 1299,437 1183,322 1067,206 928,148 765,148 601,148 462,206 346,322 231,437 173,577 173,740 Z"/>
+  </g>
+ </defs>
+ <g>
+  <g id="id2" class="Master_Slide">
+   <g id="bg-id2" class="Background"/>
+   <g id="bo-id2" class="BackgroundObjects"/>
+  </g>
+ </g>
+ <g class="SlideGroup">
+  <g>
+   <g id="container-id1">
+    <g id="id1" class="Slide" clip-path="url(#presentation_clip_path)">
+     <g class="Page">
+      <g class="TextShape">
+       <g id="id3">
+        <rect class="BoundingBox" stroke="none" fill="none" x="949" y="-77" width="3043" height="396"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id4">
+        <rect class="BoundingBox" stroke="none" fill="none" x="-79" y="1149" width="315" height="281"/>
+        <text class="SVGTextShape" transform="rotate(-90 175 1429)"><tspan class="TextParagraph" font-family="TeXGyreHeros-Italic-Identity-H" font-size="280px" font-style="italic" font-weight="400"><tspan class="TextPosition" x="175" y="1429"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">s</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyLineShape">
+       <g id="id5">
+        <rect class="BoundingBox" stroke="none" fill="none" x="281" y="837" width="4043" height="1530"/>
+        <path fill="none" stroke="rgb(238,199,130)" stroke-width="42" stroke-linejoin="miter" d="M 301,2359 L 801,858 1601,858 1801,2279 4102,2279 4302,858"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyLineShape">
+       <g id="id6">
+        <rect class="BoundingBox" stroke="none" fill="none" x="284" y="850" width="4039" height="1523"/>
+        <path fill="none" stroke="rgb(128,185,216)" stroke-width="42" stroke-linejoin="miter" d="M 301,2359 L 1051,1358 1301,1358 4102,1358 4302,858"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyLineShape">
+       <g id="id7">
+        <rect class="BoundingBox" stroke="none" fill="none" x="301" y="837" width="4002" height="1504"/>
+        <path fill="none" stroke="rgb(129,207,185)" stroke-width="42" stroke-linejoin="miter" d="M 301,2319 L 2802,2319 3002,858 4302,858"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id8">
+        <rect class="BoundingBox" stroke="none" fill="none" x="287" y="358" width="29" height="2001"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 301,2358 L 301,358"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id9">
+        <rect class="BoundingBox" stroke="none" fill="none" x="301" y="2344" width="4001" height="29"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 301,2358 L 4301,2358"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id10">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1660" y="408" width="43" height="1951"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="42" stroke-linejoin="miter" d="M 1681,2358 L 1681,408"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id11">
+        <rect class="BoundingBox" stroke="none" fill="none" x="2900" y="408" width="43" height="1951"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="42" stroke-linejoin="miter" d="M 2921,2358 L 2921,408"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id12">
+        <rect class="BoundingBox" stroke="none" fill="none" x="301" y="358" width="1382" height="2002"/>
+        <path fill="rgb(222,143,5)" fill-opacity="0.102" stroke="none" d="M 301,2359 L 301,358 1682,358 1682,2359 301,2359 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id13">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1680" y="358" width="1243" height="2002"/>
+        <path fill="rgb(1,115,178)" fill-opacity="0.102" stroke="none" d="M 2922,2359 L 2922,358 1681,358 1681,2359 2922,2359 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id14">
+        <rect class="BoundingBox" stroke="none" fill="none" x="2921" y="358" width="1382" height="2002"/>
+        <path fill="rgb(2,158,115)" fill-opacity="0.102" stroke="none" d="M 2921,2359 L 2921,358 4302,358 4302,2359 2921,2359 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id15">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1988" y="2398" width="694" height="328"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="TeXGyreHeros-Regular-Identity-H" font-size="280px" font-weight="400"><tspan class="TextPosition" x="1989" y="2656"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">Time</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id16">
+        <rect class="BoundingBox" stroke="none" fill="none" x="2216" y="1045" width="281" height="315"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="TeXGyreHeros-Italic-Identity-H" font-size="280px" font-style="italic" font-weight="400"><tspan class="TextPosition" x="2216" y="1299"><tspan fill="rgb(1,115,178)" stroke="none" style="white-space: pre">s</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id17">
+        <rect class="BoundingBox" stroke="none" fill="none" x="2357" y="1015" width="197" height="226"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="CMSY7" font-size="198px" font-style="italic" font-weight="400"><tspan class="TextPosition" x="2357" y="1197"><tspan fill="rgb(1,115,178)" stroke="none" style="white-space: pre">∗</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id18">
+        <rect class="BoundingBox" stroke="none" fill="none" x="533" y="369" width="1104" height="328"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="TeXGyreHeros-Regular-Identity-H" font-size="280px" font-weight="400"><tspan class="TextPosition" x="533" y="627"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">prepare</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id19">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1902" y="369" width="926" height="328"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="TeXGyreHeros-Regular-Identity-H" font-size="280px" font-weight="400"><tspan class="TextPosition" x="1902" y="627"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">evolve</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id20">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3106" y="369" width="1226" height="328"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="TeXGyreHeros-Regular-Identity-H" font-size="280px" font-weight="400"><tspan class="TextPosition" x="3106" y="627"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">measure</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id21">
+        <rect class="BoundingBox" stroke="none" fill="none" x="601" y="4244" width="3601" height="29"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 601,4258 L 4201,4258"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id22">
+        <rect class="BoundingBox" stroke="none" fill="none" x="737" y="4094" width="330" height="330"/>
+        <path fill="rgb(229,229,229)" stroke="none" d="M 751,4409 L 1052,4409 1052,4108 751,4108 751,4409 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 751,4409 L 1052,4409 1052,4108 751,4108 751,4409 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id23">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3337" y="4094" width="330" height="330"/>
+        <path fill="rgb(229,229,229)" stroke="none" d="M 3351,4409 L 3652,4409 3652,4108 3351,4108 3351,4409 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 3351,4409 L 3652,4409 3652,4108 3351,4108 3351,4409 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id24">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3781" y="4072" width="541" height="373"/>
+        <path fill="rgb(255,255,255)" stroke="none" d="M 3795,4430 L 4307,4430 4307,4087 3795,4087 3795,4430 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 3795,4430 L 4307,4430 4307,4087 3795,4087 3795,4430 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id25">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3759" y="4065" width="586" height="446"/>
+        <path fill="rgb(255,255,255)" stroke="none" d="M 3770,4498 L 4333,4498 4333,4076 3770,4076 3770,4498 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 3770,4498 L 4333,4498 4333,4076 3770,4076 3770,4498 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.OpenBezierShape">
+       <g id="id26">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3841" y="4232" width="422" height="112"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 3850,4335 C 3951,4213 4151,4213 4253,4335"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id27">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4042" y="4195" width="157" height="182"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 4051,4368 L 4189,4203"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ClosedBezierShape">
+       <g id="id28">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4147" y="4129" width="107" height="113"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 4224,4162 C 4218,4166 4192,4182 4170,4189 L 4206,4219 C 4209,4197 4221,4168 4224,4162 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 4224,4162 C 4218,4166 4192,4182 4170,4189 L 4206,4219 C 4209,4197 4221,4168 4224,4162 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id29">
+        <rect class="BoundingBox" stroke="none" fill="none" x="178" y="4044" width="460" height="425"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="CMSY10" font-size="316px" font-style="italic" font-weight="700"><tspan class="TextPosition" x="178" y="4387"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">|</tspan><tspan font-family="TeXGyreHeros-Regular-Identity-H" font-style="normal" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">0</tspan><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">⟩</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id30">
+        <rect class="BoundingBox" stroke="none" fill="none" x="601" y="3844" width="3601" height="29"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 601,3858 L 4201,3858"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id31">
+        <rect class="BoundingBox" stroke="none" fill="none" x="737" y="3694" width="330" height="330"/>
+        <path fill="rgb(229,229,229)" stroke="none" d="M 751,4009 L 1052,4009 1052,3708 751,3708 751,4009 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 751,4009 L 1052,4009 1052,3708 751,3708 751,4009 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id32">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3337" y="3694" width="330" height="330"/>
+        <path fill="rgb(229,229,229)" stroke="none" d="M 3351,4009 L 3652,4009 3652,3708 3351,3708 3351,4009 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 3351,4009 L 3652,4009 3652,3708 3351,3708 3351,4009 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id33">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3781" y="3673" width="541" height="372"/>
+        <path fill="rgb(255,255,255)" stroke="none" d="M 3795,4030 L 4307,4030 4307,3687 3795,3687 3795,4030 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 3795,4030 L 4307,4030 4307,3687 3795,3687 3795,4030 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id34">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3759" y="3665" width="586" height="446"/>
+        <path fill="rgb(255,255,255)" stroke="none" d="M 3770,4098 L 4333,4098 4333,3676 3770,3676 3770,4098 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 3770,4098 L 4333,4098 4333,3676 3770,3676 3770,4098 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.OpenBezierShape">
+       <g id="id35">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3841" y="3833" width="422" height="112"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 3850,3936 C 3951,3813 4151,3813 4253,3936"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id36">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4042" y="3795" width="157" height="182"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 4051,3968 L 4189,3803"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ClosedBezierShape">
+       <g id="id37">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4147" y="3732" width="103" height="109"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 4224,3762 C 4218,3766 4192,3783 4170,3790 L 4206,3819 C 4209,3798 4221,3769 4224,3762 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 4224,3762 C 4218,3766 4192,3783 4170,3790 L 4206,3819 C 4209,3798 4221,3769 4224,3762 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id38">
+        <rect class="BoundingBox" stroke="none" fill="none" x="178" y="3644" width="460" height="425"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="CMSY10" font-size="316px" font-style="italic" font-weight="700"><tspan class="TextPosition" x="178" y="3987"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">|</tspan><tspan font-family="TeXGyreHeros-Regular-Identity-H" font-style="normal" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">0</tspan><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">⟩</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id39">
+        <rect class="BoundingBox" stroke="none" fill="none" x="601" y="3444" width="3601" height="29"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 601,3458 L 4201,3458"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id40">
+        <rect class="BoundingBox" stroke="none" fill="none" x="737" y="3294" width="330" height="330"/>
+        <path fill="rgb(229,229,229)" stroke="none" d="M 751,3609 L 1052,3609 1052,3308 751,3308 751,3609 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 751,3609 L 1052,3609 1052,3308 751,3308 751,3609 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id41">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3337" y="3294" width="330" height="330"/>
+        <path fill="rgb(229,229,229)" stroke="none" d="M 3351,3609 L 3652,3609 3652,3308 3351,3308 3351,3609 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 3351,3609 L 3652,3609 3652,3308 3351,3308 3351,3609 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id42">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3781" y="3273" width="541" height="372"/>
+        <path fill="rgb(255,255,255)" stroke="none" d="M 3795,3630 L 4307,3630 4307,3287 3795,3287 3795,3630 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 3795,3630 L 4307,3630 4307,3287 3795,3287 3795,3630 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id43">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3759" y="3265" width="586" height="446"/>
+        <path fill="rgb(255,255,255)" stroke="none" d="M 3770,3698 L 4333,3698 4333,3276 3770,3276 3770,3698 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 3770,3698 L 4333,3698 4333,3276 3770,3276 3770,3698 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.OpenBezierShape">
+       <g id="id44">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3841" y="3433" width="422" height="111"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 3850,3536 C 3951,3414 4151,3414 4253,3536"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id45">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4042" y="3395" width="157" height="182"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 4051,3568 L 4189,3403"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ClosedBezierShape">
+       <g id="id46">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4169" y="3362" width="56" height="58"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 4224,3362 C 4218,3366 4192,3382 4170,3390 L 4206,3419 C 4209,3398 4221,3368 4224,3362 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ClosedBezierShape">
+       <g id="id47">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4147" y="3329" width="107" height="112"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 4224,3362 C 4218,3366 4192,3382 4170,3390 L 4206,3419 C 4209,3398 4221,3368 4224,3362 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id48">
+        <rect class="BoundingBox" stroke="none" fill="none" x="178" y="3244" width="460" height="425"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="CMSY10" font-size="316px" font-style="italic" font-weight="700"><tspan class="TextPosition" x="178" y="3587"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">|</tspan><tspan font-family="TeXGyreHeros-Regular-Identity-H" font-style="normal" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">0</tspan><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">⟩</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id49">
+        <rect class="BoundingBox" stroke="none" fill="none" x="601" y="3044" width="3601" height="29"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 601,3058 L 4201,3058"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id50">
+        <rect class="BoundingBox" stroke="none" fill="none" x="737" y="2894" width="330" height="330"/>
+        <path fill="rgb(229,229,229)" stroke="none" d="M 751,3209 L 1052,3209 1052,2908 751,2908 751,3209 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 751,3209 L 1052,3209 1052,2908 751,2908 751,3209 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id51">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3337" y="2894" width="330" height="330"/>
+        <path fill="rgb(229,229,229)" stroke="none" d="M 3351,3209 L 3652,3209 3652,2908 3351,2908 3351,3209 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 3351,3209 L 3652,3209 3652,2908 3351,2908 3351,3209 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id52">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3781" y="2873" width="541" height="372"/>
+        <path fill="rgb(255,255,255)" stroke="none" d="M 3795,3230 L 4307,3230 4307,2887 3795,2887 3795,3230 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 3795,3230 L 4307,3230 4307,2887 3795,2887 3795,3230 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id53">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3759" y="2865" width="586" height="446"/>
+        <path fill="rgb(255,255,255)" stroke="none" d="M 3770,3298 L 4333,3298 4333,2876 3770,2876 3770,3298 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 3770,3298 L 4333,3298 4333,2876 3770,2876 3770,3298 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.OpenBezierShape">
+       <g id="id54">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3841" y="3033" width="422" height="112"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 3850,3136 C 3951,3013 4151,3013 4253,3136"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.LineShape">
+       <g id="id55">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4042" y="2995" width="157" height="182"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 4051,3168 L 4189,3003"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.ClosedBezierShape">
+       <g id="id56">
+        <rect class="BoundingBox" stroke="none" fill="none" x="4147" y="2929" width="107" height="113"/>
+        <path fill="rgb(0,0,0)" stroke="none" d="M 4224,2962 C 4218,2966 4192,2982 4170,2989 L 4206,3019 C 4209,2997 4221,2968 4224,2962 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="22" stroke-linejoin="miter" d="M 4224,2962 C 4218,2966 4192,2982 4170,2989 L 4206,3019 C 4209,2997 4221,2968 4224,2962 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id57">
+        <rect class="BoundingBox" stroke="none" fill="none" x="737" y="4094" width="330" height="330"/>
+        <path fill="rgb(247,229,197)" stroke="none" d="M 751,4409 L 1052,4409 1052,4108 751,4108 751,4409 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 751,4409 L 1052,4409 1052,4108 751,4108 751,4409 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id58">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3337" y="4094" width="330" height="330"/>
+        <path fill="rgb(217,240,234)" stroke="none" d="M 3351,4409 L 3652,4409 3652,4108 3351,4108 3351,4409 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 3351,4409 L 3652,4409 3652,4108 3351,4108 3351,4409 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id59">
+        <rect class="BoundingBox" stroke="none" fill="none" x="737" y="3694" width="330" height="330"/>
+        <path fill="rgb(242,212,160)" stroke="none" d="M 751,4009 L 1052,4009 1052,3708 751,3708 751,4009 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 751,4009 L 1052,4009 1052,3708 751,3708 751,4009 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id60">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3337" y="3694" width="330" height="330"/>
+        <path fill="rgb(220,241,235)" stroke="none" d="M 3351,4009 L 3652,4009 3652,3708 3351,3708 3351,4009 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 3351,4009 L 3652,4009 3652,3708 3351,3708 3351,4009 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id61">
+        <rect class="BoundingBox" stroke="none" fill="none" x="737" y="3294" width="330" height="330"/>
+        <path fill="rgb(246,226,190)" stroke="none" d="M 751,3609 L 1052,3609 1052,3308 751,3308 751,3609 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 751,3609 L 1052,3609 1052,3308 751,3308 751,3609 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id62">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3337" y="3294" width="330" height="330"/>
+        <path fill="rgb(169,222,207)" stroke="none" d="M 3351,3609 L 3652,3609 3652,3308 3351,3308 3351,3609 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 3351,3609 L 3652,3609 3652,3308 3351,3308 3351,3609 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id63">
+        <rect class="BoundingBox" stroke="none" fill="none" x="737" y="2894" width="330" height="330"/>
+        <path fill="rgb(244,218,172)" stroke="none" d="M 751,3209 L 1052,3209 1052,2908 751,2908 751,3209 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 751,3209 L 1052,3209 1052,2908 751,2908 751,3209 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id64">
+        <rect class="BoundingBox" stroke="none" fill="none" x="3337" y="2894" width="330" height="330"/>
+        <path fill="rgb(174,224,210)" stroke="none" d="M 3351,3209 L 3652,3209 3652,2908 3351,2908 3351,3209 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 3351,3209 L 3652,3209 3652,2908 3351,2908 3351,3209 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id65">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1201" y="2857" width="2002" height="1603"/>
+        <path fill="rgb(1,115,178)" stroke="none" d="M 1201,4459 L 1201,2858 3202,2858 3202,4459 1201,4459 Z"/>
+       </g>
+      </g>
+      <g class="com.sun.star.drawing.PolyPolygonShape">
+       <g id="id66">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1187" y="2843" width="2030" height="1631"/>
+        <path fill="rgb(255,255,255)" fill-opacity="0.698" stroke="none" d="M 1201,4459 L 3202,4459 3202,2858 1201,2858 1201,4459 Z"/>
+        <path fill="none" stroke="rgb(0,0,0)" stroke-width="28" stroke-linejoin="miter" d="M 1201,4459 L 3202,4459 3202,2858 1201,2858 1201,4459 Z"/>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id67">
+        <rect class="BoundingBox" stroke="none" fill="none" x="178" y="2844" width="460" height="425"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="CMSY10" font-size="316px" font-style="italic" font-weight="700"><tspan class="TextPosition" x="178" y="3187"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">|</tspan><tspan font-family="TeXGyreHeros-Regular-Identity-H" font-style="normal" font-weight="400" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">0</tspan><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">⟩</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id68">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1249" y="3205" width="351" height="396"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="TeXGyreHeros-Italic-Identity-H" font-size="351px" font-style="italic" font-weight="400"><tspan class="TextPosition" x="1249" y="3523"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">e</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id69">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1445" y="3149" width="246" height="290"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="TeXGyreHeros-Regular-Identity-H" font-size="245px" font-weight="400"><tspan class="TextPosition" x="1445" y="3378"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">–</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id70">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1574" y="3155" width="318" height="277"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="TeXGyreHeros-Italic-Identity-H" font-size="245px" font-style="italic" font-weight="400"><tspan class="TextPosition" x="1582" y="3379"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">itH</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id71">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1882" y="3250" width="545" height="209"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="TeXGyreHeros-Regular-Identity-H" font-size="176px" font-weight="400"><tspan class="TextPosition" x="1882" y="3415"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">target</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id72">
+        <rect class="BoundingBox" stroke="none" fill="none" x="2346" y="3149" width="246" height="290"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="CMR7" font-size="245px" font-weight="400"><tspan class="TextPosition" x="2346" y="3378"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">(</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id73">
+        <rect class="BoundingBox" stroke="none" fill="none" x="2456" y="3155" width="246" height="277"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="TeXGyreHeros-Italic-Identity-H" font-size="245px" font-style="italic" font-weight="400"><tspan class="TextPosition" x="2456" y="3379"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">s</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id74">
+        <rect class="BoundingBox" stroke="none" fill="none" x="2579" y="3108" width="176" height="201"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="CMSY5" font-size="176px" font-style="italic" font-weight="400"><tspan class="TextPosition" x="2579" y="3269"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">∗</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id75">
+        <rect class="BoundingBox" stroke="none" fill="none" x="2726" y="3149" width="331" height="290"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="MSBM7" font-size="245px" font-weight="400"><tspan class="TextPosition" x="2726" y="3378"><tspan font-family="CMR7" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">)</tspan><tspan font-family="CMMI7" font-style="italic" fill="rgb(0,0,0)" stroke="none" style="white-space: pre">/</tspan><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">ℏ</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id76">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1387" y="3791" width="1912" height="248"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="TeXGyreHeros-Regular-Identity-H" font-size="212px" font-weight="400"><tspan class="TextPosition" x="1387" y="3986"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">time-independent</tspan></tspan></tspan></text>
+       </g>
+      </g>
+      <g class="TextShape">
+       <g id="id77">
+        <rect class="BoundingBox" stroke="none" fill="none" x="1338" y="4044" width="2001" height="248"/>
+        <text class="SVGTextShape"><tspan class="TextParagraph" font-family="TeXGyreHeros-Regular-Identity-H" font-size="212px" font-weight="400"><tspan class="TextPosition" x="1338" y="4239"><tspan fill="rgb(0,0,0)" stroke="none" style="white-space: pre">many-body analog</tspan></tspan></tspan></text>
+       </g>
+      </g>
+     </g>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
