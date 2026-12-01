@@ -105,7 +105,7 @@ Example
 ...
 >>> sampler = LeapHybridNLSampler()     # doctest: +SKIP
 >>> sampler.properties["maximum_state_size"]    # doctest: +SKIP
-786432000
+1572864000
 
 
 .. _property_nl_maximum_time_limit_hrs:
