@@ -37,11 +37,11 @@ the |cloud| quantum cloud service.
 
         The gate-model architecture for quantum computing.
 
-    .. grid-item-card:: :ref:`analog_digital_intro`
-        :link: analog_digital_intro
+    .. grid-item-card:: :ref:`qpu_adqc_intro`
+        :link: qpu_adqc_intro
         :link-type: ref
 
-        What analog-digital quantum computing is and how it works (alex's revision).
+        What analog-digital quantum computing is and how it works.
 
     .. grid-item-card:: :ref:`qpu_workflow`
         :link: qpu_workflow
