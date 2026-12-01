@@ -4,11 +4,7 @@
 Installing the Ocean SDK
 ========================
 
-Ocean software is supported on the following operating systems:
-
-*   **Linux:** tested on 64-bit OS
-*   **Windows:** tested on 64-bit Windows 8, 10
-*   **Mac:** tested on macOS 10.15.5 (Xcode 12.2)
+Ocean software is supported on Linux, Windows, and Mac operating systems.
 
 Ocean software requires a :ref:`Python environment <ocean_install_python_env>`.
 Python versions |python_requires| are supported.
