@@ -57,7 +57,7 @@ Reference Documentation
     A package providing graphs and algorithms for working with D-Wave quantum
     computers.
 
-    :bdg-link-primary:`code <https://github.com/dwavesystems/dwave-gate>`
+    :bdg-link-primary:`code <https://github.com/dwavesystems/dwave-graphs>`
 
 .. dropdown:: :ref:`dwave-hybrid <index_hybrid>` (|hybrid_version|): Framework for
     building hybrid solvers.
