@@ -1,8 +1,8 @@
-.. _qpu_analog_digital_quantum_computation:
+.. _qpu_adqc_intro:
 
-===========================================
-What Is Analog-Digital Quantum Computation?
-===========================================
+=========================================
+What Is Analog-Digital Quantum Computing?
+=========================================
 
 Analog-digital quantum computing (ADQC) is used to study how a prepared
 quantum state evolves and tries to answer the question: *How does a quantum
