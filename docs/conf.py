@@ -72,8 +72,7 @@ sitemap_url_scheme = "{link}"
 source_suffix = {'.rst': 'restructuredtext', '.md': 'restructuredtext'}
 
 # TODO: see if we can do with a smaller config (https://docs.mathjax.org/en/stable/config-files.html)
-# (Joel Feb 2022). previous CDN path used in system docs
-# mathjax_path = 'https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js?config=TeX-MML-AM_CHTML'
+# (Joel Feb 2022).
 templates_path = ['_templates'] # Needed for macros using in reformulating (Quantum Research)
 mathjax_path = 'https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-MML-AM_CHTML'
 
