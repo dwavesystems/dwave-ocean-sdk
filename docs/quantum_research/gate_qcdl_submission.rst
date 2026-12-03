@@ -17,30 +17,38 @@ section.
 About the Simulator
 ===================
 
-the |cloud|_ service provides a Monte Carlo simulator of QCDL programs.
+The |cloud|_ service provides a Monte Carlo simulator of QCDL programs.
 
 This simulator closely models the classical and quantum operation of the QPU
 with varying approximations. It instantiates a "state" representing both
 classical and quantum components of the hardware and then executes your QCDL
-instructions one at a time to update that state. As a Monte Carlo simulator, it
-is significantly slower than a "sampling" simulator and scales linearly with the
-number of shots; however, its operation is
-`embarrassingly parallel <https://en.m.wikipedia.org/wiki/Embarrassingly_parallel>`_.
+instructions one at a time to update that state.
+
+As a shot-by-shot Monte Carlo simulator, it is significantly *slower* than an
+exact statevector simulator and scales linearly with the number of shots
+(however, its operation is
+`embarrassingly parallel <https://en.m.wikipedia.org/wiki/Embarrassingly_parallel>`_).
+For example, it does not multiply the circuit's operations into a single matrix
+that can then extract probabilities for each outcome. Computations are executed
+operation by operation with Monte Carlo to support realtime control flow,
+enable a computation to progress along multiple trajectories based on
+mid-circuit measurements, and to simulate noise events. |dwave_short| is working
+to improve performance by various means.
 
 .. tip::
     Accuracy bears a simulation cost and error handling increases circuit
     complexity. It is advisable to start circuit development against the ideal
     simulator and then introduce error modeling.
 
-The simulator in the |cloud|_ service supports two modes of simulations. The
-following table compares these two simulation modes.
+The simulator in the |cloud|_ service supports ideal and noisy simulations. The
+following table compares these two simulations.
 
 .. list-table::
     :header-rows: 1
 
     *   -   Characteristic
-        -   Statevector Simulation
-        -   Dual-Rail Erasure Simulation
+        -   Ideal
+        -   Noisy
     *   -   Noise model.
         -   Solver parameter :ref:`parameter_drsim_noise_model` set to
             ``False``.
@@ -57,15 +65,7 @@ following table compares these two simulation modes.
         -   Scales as :math:`O(s*g*2^n)` where :math:`n` is the number of qubits,
             :math:`s` the number of shots, and :math:`g` the number of gates.
 
-        -   Slower but same scaling.
-    *   -   Supported gates.
-        -   All gates available in Qiskit (no transpilation required).
-        -   Subset of gates (transpilation required).
-    *   -   Support for errors.
-        -   No support. (Returns :math:`0` for ``mced``, signifying no leak.)
-        -   Supports the ``mced`` instruction to detect if the qubit has been
-            erased, and the ``leak`` and ``seep`` instructions to simulate
-            leakage and seepage errors.
+        -   Slower due to added gates used to simulate noise.
 
 
 .. _qcdl_submitting_programs:
