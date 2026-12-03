@@ -291,10 +291,10 @@ This table lists the physical properties of the calibrated QPU.
         - :math:`\text{Z12}`
 
     *   - Number of :ref:`qubits <property_qpu_qubits>`
-        - :math:`4559`
+        - :math:`4550`
 
     *   - Number of :ref:`couplers <property_qpu_couplers>`
-        - :math:`41186`
+        - :math:`41009`
 
     *   - :ref:`Qubit temperature <qpu_errors_temperature>`
         - :math:`20 \pm 1.0\ \text{mK}`
@@ -585,7 +585,7 @@ and available through the Ocean SDK.
         -
     *   -   Advantage2_system1
         -   :ref:`2026-12-03 <adv2_1_1583>`
-        -   1583        
+        -   247, 362, 608, 620, 1583, 2917, 2996, 3011, 3023, 4758        
 
     *   -   Advantage2_system1
         -   :ref:`2026-11-06 <adv2_1_1297>`
