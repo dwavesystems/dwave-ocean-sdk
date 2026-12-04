@@ -434,3 +434,8 @@ img.admin-icon {
     width: 1em;
     vertical-align: -0.125em;
 }
+
+/* Mathjax */
+div.math {
+    justify-content: center;
+}
