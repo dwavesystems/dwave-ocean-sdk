@@ -5,7 +5,7 @@ Source Code
 ===========
 
 Ocean source code is hosted in the
-`D-Wave Systems Inc. <https://github.com/dwavesystems>`_ GitHub repository.
+`D-Wave Quantum Inc. <https://github.com/dwavesystems>`_ GitHub repository.
 
 Ocean SDK
 =========
