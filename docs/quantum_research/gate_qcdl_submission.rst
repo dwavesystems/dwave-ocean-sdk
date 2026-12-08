@@ -54,7 +54,10 @@ following table compares these two simulations.
             ``False``.
 
             Useful during initial testing of QCDL programs before introducing
-            noise.
+            noise. You can also target parts of your circuit with
+            :func:`~dwave.gate.qcdl.operations.leak` and
+            :func:`~dwave.gate.qcdl.operations.seep` operations for controlled
+            introduction of noise.
         -   Solver parameter :ref:`parameter_drsim_noise_model` set to
             ``True``.
 
