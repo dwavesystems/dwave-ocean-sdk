@@ -1030,8 +1030,6 @@ The next example loops until a qubit has been erased. The
 The next example demonstrates an active reset, looping until all qubits are in a
 :math:`\ket 0` state.
 
-.. todo:: The next example needs to be fixed
-
 .. testcode::
     :skipif: True
 
@@ -1045,11 +1043,12 @@ The next example demonstrates an active reset, looping until all qubits are in a
         in_0 = sc.Register(name=name)
         with sc.DoWhile(None):
             in_0 <<= 1
-            for q in sc.qubits:
+            for q in sc.qcdl_modules:
                 measure(q)
                 with q.If(q):
                     x(q)
-                    Register(q, name=name) <<= 0
+                    reg = Register(q, name=name, alias=True)
+                    reg <<= 0
             # if any were not in 0, iterate again
             sc.all_to_all(send=in_0==0, reduce_op="|")
 
