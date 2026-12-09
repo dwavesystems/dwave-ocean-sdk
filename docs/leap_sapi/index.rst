@@ -110,8 +110,8 @@ Users with :ref:`limited solver access <admin_def_solver_access_limit>` can
 submit problems to the solvers in a project while their remaining solver-access
 time\ [#]_ for that project is sufficient.
 
-The maximum number of problems per user in a project that can be in a solver 
-queue is 1,000; if this maximum is exceeded, then problems are rejected.
+In a project, a solver queues up to 1000 submitted problems per user; if you
+exceed this maximum, those additional problems are rejected.
 
 .. [#] For information about customer plans, see the
     `Leap Customer Plans <https://cloud.dwavesys.com/leap/plans>`_ page.
