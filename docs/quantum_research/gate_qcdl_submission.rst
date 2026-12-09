@@ -63,7 +63,11 @@ following table compares these two simulations.
 
             This simulation is useful for exploring the impact of erasures on
             QCDL programs. It operates by randomly applying Pauli errors,
-            leakages, and seepages after quantum gates and idles.
+            leakages, and seepages after quantum gates and idles. You can also
+            target parts of your circuit with
+            :func:`~dwave.gate.qcdl.operations.leak` and
+            :func:`~dwave.gate.qcdl.operations.seep` operations for controlled
+            introduction of noise.
     *   -   Runtime.
         -   Scales as :math:`O(s*g*2^n)` where :math:`n` is the number of qubits,
             :math:`s` the number of shots, and :math:`g` the number of gates.
