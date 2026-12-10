@@ -440,3 +440,8 @@ img.admin-icon {
 div.math {
     justify-content: center;
 }
+
+/* Workaround for https://github.com/readthedocs/addons/issues/666 */
+div.tooltip[data-linkpreview-href] {
+    opacity: 1 !important;
+}
