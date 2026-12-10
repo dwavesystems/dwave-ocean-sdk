@@ -154,7 +154,7 @@ jobs:
 
   test-doctest:
     docker:
-      - image: python:3.13    # As of Dec 2025, Ocean's RTD build uses 3.13
+      - image: python:3.14
 
     steps:
       - checkout
