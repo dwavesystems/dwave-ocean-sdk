@@ -445,3 +445,8 @@ div.math {
 div.tooltip[data-linkpreview-href] {
     opacity: 1 !important;
 }
+
+/* Dotted underline for :term: glossary tooltips */
+article.bd-article a.reference.internal[href*="#term-"] {
+    text-decoration-style: dotted;
+}
