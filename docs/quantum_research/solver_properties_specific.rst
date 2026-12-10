@@ -270,8 +270,8 @@ Advantage2_system1
 ==================
 
 All data presented in this section are specific to the **Advantage2_system1**
-solver. The |adv2_tm| system QPU is based on a physical lattice of qubits and
-couplers known as the *Zephyr*\ |tm| topology. For information, see the
+solver. The |adv2| system QPU is based on a physical lattice of qubits and
+couplers known as the *Zephyr* topology. For information, see the
 :ref:`topology_intro_zephyr` section.
 
 Physical Properties
@@ -382,7 +382,7 @@ Advantage_system6
 =================
 
 All data presented in this section are specific to the **Advantage_system6**
-solver. The |dwave_5kq| QPU is based on a physical lattice of qubits and
+solver. The |dwave_5kq_tm| QPU is based on a physical lattice of qubits and
 couplers known as the *Pegasus*\ |tm| topology. For information,
 see the :ref:`topology_intro_pegasus` section.
 
@@ -460,15 +460,16 @@ This table lists the physical properties of the calibrated QPU.
         - :math:`\leq 0.001`
 
 .. [#]
-    Some notes for the QPU properties are as follows:
 
-    .. include:: ../shared/qpu_specific_specs.rst
-        :start-after: start_qpu_adv_only_prop_notes
-        :end-before: end_qpu_adv_only_prop_notes
+Some notes for the QPU properties are as follows:
 
-    .. include:: ../shared/qpu_specific_specs.rst
-        :start-after: start_qpu_adv_and_adv2_prop_notes
-        :end-before: end_qpu_adv_and_adv2_prop_notes
+.. include:: ../shared/qpu_specific_specs.rst
+    :start-after: start_qpu_adv_only_prop_notes
+    :end-before: end_qpu_adv_only_prop_notes
+
+.. include:: ../shared/qpu_specific_specs.rst
+    :start-after: start_qpu_adv_and_adv2_prop_notes
+    :end-before: end_qpu_adv_and_adv2_prop_notes
 
 Annealing Schedule
 ------------------
