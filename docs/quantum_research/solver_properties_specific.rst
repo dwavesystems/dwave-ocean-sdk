@@ -137,12 +137,11 @@ This table lists the physical properties of the calibrated QPU.
         - :math:`\leq 0.001`
 
 .. [#]
+    Some notes for the QPU properties are as follows:
 
-Some notes for the QPU properties are as follows:
-
-.. include:: ../shared/qpu_specific_specs.rst
-    :start-after: start_qpu_adv_and_adv2_prop_notes
-    :end-before: end_qpu_adv_and_adv2_prop_notes
+    .. include:: ../shared/qpu_specific_specs.rst
+        :start-after: start_qpu_adv_and_adv2_prop_notes
+        :end-before: end_qpu_adv_and_adv2_prop_notes
 
 Annealing Schedule
 ------------------
@@ -243,12 +242,11 @@ This table lists the physical properties of the calibrated QPU.
         - :math:`\leq 0.001`
 
 .. [#]
+    Some notes for the QPU properties are as follows:
 
-Some notes for the QPU properties are as follows:
-
-.. include:: ../shared/qpu_specific_specs.rst
-    :start-after: start_qpu_adv_and_adv2_prop_notes
-    :end-before: end_qpu_adv_and_adv2_prop_notes
+    .. include:: ../shared/qpu_specific_specs.rst
+        :start-after: start_qpu_adv_and_adv2_prop_notes
+        :end-before: end_qpu_adv_and_adv2_prop_notes
 
 Annealing Schedule
 ------------------
@@ -348,12 +346,11 @@ This table lists the physical properties of the calibrated QPU.
         - :math:`\leq 0.001`
 
 .. [#]
+    Some notes for the QPU properties are as follows:
 
-Some notes for the QPU properties are as follows:
-
-.. include:: ../shared/qpu_specific_specs.rst
-    :start-after: start_qpu_adv_and_adv2_prop_notes
-    :end-before: end_qpu_adv_and_adv2_prop_notes
+    .. include:: ../shared/qpu_specific_specs.rst
+        :start-after: start_qpu_adv_and_adv2_prop_notes
+        :end-before: end_qpu_adv_and_adv2_prop_notes
 
 Annealing Schedule
 ------------------
@@ -460,16 +457,15 @@ This table lists the physical properties of the calibrated QPU.
         - :math:`\leq 0.001`
 
 .. [#]
+    Some notes for the QPU properties are as follows:
 
-Some notes for the QPU properties are as follows:
+    .. include:: ../shared/qpu_specific_specs.rst
+        :start-after: start_qpu_adv_only_prop_notes
+        :end-before: end_qpu_adv_only_prop_notes
 
-.. include:: ../shared/qpu_specific_specs.rst
-    :start-after: start_qpu_adv_only_prop_notes
-    :end-before: end_qpu_adv_only_prop_notes
-
-.. include:: ../shared/qpu_specific_specs.rst
-    :start-after: start_qpu_adv_and_adv2_prop_notes
-    :end-before: end_qpu_adv_and_adv2_prop_notes
+    .. include:: ../shared/qpu_specific_specs.rst
+        :start-after: start_qpu_adv_and_adv2_prop_notes
+        :end-before: end_qpu_adv_and_adv2_prop_notes
 
 Annealing Schedule
 ------------------
