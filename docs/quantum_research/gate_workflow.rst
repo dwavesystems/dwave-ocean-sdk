@@ -981,7 +981,7 @@ condition value used in the ``If`` statement here and in subsequent examples.
         send_register = sc.Register(name=name)
 
         # set the register on q0 to 0 or 1
-        measure(q0, register=q0.Register(name=name))
+        measure(q0, register=q0.Register(name=name, alias=True))
 
         # if any of the copies of the register are equal to 1, then all
         # will receive a condition of True.
