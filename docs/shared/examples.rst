@@ -133,7 +133,7 @@ that is passed to a gate-model simulator in the
     from dwave.gate.qcdl.operations import cx, h, measure
 
     @qcdl(num_qubits=2)
-    def qcdl_program(q0, q1):
+    def bell_circuit(q0, q1):
         h(q0)        # Hadamard gate on q0
         cx(q0, q1)   # CNOT with q0 as control, q1 as target
         measure(q0)
@@ -141,6 +141,7 @@ that is passed to a gate-model simulator in the
 
     # Submit to a gate-model simulator
 
+    qcdl_program = bell_circuit()
     simulator = LeapQCDLSimulator()
     future = simulator.run(qcdl_program, shots=3)
     result = future.result().result
