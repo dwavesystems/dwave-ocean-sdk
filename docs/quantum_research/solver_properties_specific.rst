@@ -6,7 +6,7 @@ Per-QPU Solver Properties and Schedules
 
 The following sections provide information for advanced users who want to better
 understand and leverage the physical implementation of |dwave_short|'s various
-quantum processing units (QPUs) available in the Leap service\ [#]_.
+annealing\ [#]_ :term:`QPUs <QPU>` available in the Leap service\ [#]_.
 This information includes:
 
 *   Summary of a QPU's physical properties---The values provided are
@@ -39,6 +39,10 @@ This information includes:
         {6.62607004 \times 10^{-34} \times 10^9}
 
         &= 1.5092 \times 10^{24} A(s)_{\text{[Joules]}}
+
+.. [#]
+    For properties of gate-model solvers, see the :ref:`qpu_index_about_gm`
+    section.
 
 .. [#]
         Depending on your customer contract, customer plan, and
@@ -133,12 +137,11 @@ This table lists the physical properties of the calibrated QPU.
         - :math:`\leq 0.001`
 
 .. [#]
+    Some notes for the QPU properties are as follows:
 
-Some notes for the QPU properties are as follows:
-
-.. include:: ../shared/qpu_specific_specs.rst
-    :start-after: start_qpu_adv_and_adv2_prop_notes
-    :end-before: end_qpu_adv_and_adv2_prop_notes
+    .. include:: ../shared/qpu_specific_specs.rst
+        :start-after: start_qpu_adv_and_adv2_prop_notes
+        :end-before: end_qpu_adv_and_adv2_prop_notes
 
 Annealing Schedule
 ------------------
@@ -239,12 +242,11 @@ This table lists the physical properties of the calibrated QPU.
         - :math:`\leq 0.001`
 
 .. [#]
+    Some notes for the QPU properties are as follows:
 
-Some notes for the QPU properties are as follows:
-
-.. include:: ../shared/qpu_specific_specs.rst
-    :start-after: start_qpu_adv_and_adv2_prop_notes
-    :end-before: end_qpu_adv_and_adv2_prop_notes
+    .. include:: ../shared/qpu_specific_specs.rst
+        :start-after: start_qpu_adv_and_adv2_prop_notes
+        :end-before: end_qpu_adv_and_adv2_prop_notes
 
 Annealing Schedule
 ------------------
@@ -266,8 +268,8 @@ Advantage2_system1
 ==================
 
 All data presented in this section are specific to the **Advantage2_system1**
-solver. The |adv2_tm| system QPU is based on a physical lattice of qubits and
-couplers known as the *Zephyr*\ |tm| topology. For information, see the
+solver. The |adv2| system QPU is based on a physical lattice of qubits and
+couplers known as the *Zephyr* topology. For information, see the
 :ref:`topology_intro_zephyr` section.
 
 Physical Properties
@@ -291,10 +293,10 @@ This table lists the physical properties of the calibrated QPU.
         - :math:`\text{Z12}`
 
     *   - Number of :ref:`qubits <property_qpu_qubits>`
-        - :math:`4560`
+        - :math:`4547`
 
     *   - Number of :ref:`couplers <property_qpu_couplers>`
-        - :math:`41205`
+        - :math:`40938`
 
     *   - :ref:`Qubit temperature <qpu_errors_temperature>`
         - :math:`20 \pm 1.0\ \text{mK}`
@@ -344,12 +346,11 @@ This table lists the physical properties of the calibrated QPU.
         - :math:`\leq 0.001`
 
 .. [#]
+    Some notes for the QPU properties are as follows:
 
-Some notes for the QPU properties are as follows:
-
-.. include:: ../shared/qpu_specific_specs.rst
-    :start-after: start_qpu_adv_and_adv2_prop_notes
-    :end-before: end_qpu_adv_and_adv2_prop_notes
+    .. include:: ../shared/qpu_specific_specs.rst
+        :start-after: start_qpu_adv_and_adv2_prop_notes
+        :end-before: end_qpu_adv_and_adv2_prop_notes
 
 Annealing Schedule
 ------------------
@@ -378,7 +379,7 @@ Advantage_system6
 =================
 
 All data presented in this section are specific to the **Advantage_system6**
-solver. The |dwave_5kq| QPU is based on a physical lattice of qubits and
+solver. The |dwave_5kq_tm| QPU is based on a physical lattice of qubits and
 couplers known as the *Pegasus*\ |tm| topology. For information,
 see the :ref:`topology_intro_pegasus` section.
 
@@ -583,6 +584,10 @@ and available through the Ocean SDK.
     *   -   **Advantage2_system1**
         -
         -
+    *   -   Advantage2_system1
+        -   :ref:`2026-12-11 <adv2_1_1583>`
+        -   247, 362, 535, 608, 620, 1589, 1980, 2554, 2917, 2996, 3011, 3023,
+            4758        
 
     *   -   Advantage2_system1
         -   :ref:`2026-11-06 <adv2_1_1297>`

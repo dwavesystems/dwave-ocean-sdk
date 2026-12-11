@@ -554,10 +554,6 @@ You may find the following field descriptions helpful.
             period. Consumption of solver-access time is aggregated across all
             regions.
 
-            **Note:** The maximum number of problems per member that can be in
-            a solver queue is 1,000; if this maximum is exceeded, then problems
-            are rejected.
-
     *   -   **Allocation Start Date (UTC)**
         -   The date (inclusive) that access is provided to solvers. This date
             is determined by the customer contract.
