@@ -1,7 +1,7 @@
 version: 2.1
 
 orbs:
-  ocean: dwave/ocean@1
+  ocean: dwave/ocean@dev:1aac47b
   windows: circleci/windows@5
 
 environment:
