@@ -104,7 +104,7 @@ string by setting the function's ``to_Display=False`` parameter.
 Gates
 -----
 
-The gates ``dwave-gate`` supports match the method names in a Qiskit
+The gates ``dwave-gate`` supports mostly match the method names in a Qiskit
 QuantumCircuit_ (e.g., :func:`~dwave.gate.qcdl.operations.h`,
 :func:`~dwave.gate.qcdl.operations.sx`, :func:`~dwave.gate.qcdl.operations.rz`,
 :func:`~dwave.gate.qcdl.operations.cz`, etc).
