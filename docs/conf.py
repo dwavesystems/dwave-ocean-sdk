@@ -61,7 +61,7 @@ autosummary_generate = True
 numfig = True
 
 # SEO and canonical tags:
-html_baseurl = os.environ.get("READTHEDOCS_CANONICAL_URL", "")
+html_baseurl = os.environ.get("READTHEDOCS_CANONICAL_URL", "https://docs.dwavequantum.com/en/latest/")
 sitemap_url_scheme = "{link}"
 
 source_suffix = {'.rst': 'restructuredtext', '.md': 'restructuredtext'}
