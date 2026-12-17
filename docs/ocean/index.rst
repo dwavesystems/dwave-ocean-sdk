@@ -14,6 +14,7 @@ Ocean SDK
     source_code
     release_notes
     contribute
+    security
     ai_policy
 
 Ocean\ |tm| software is a suite of tools for using
