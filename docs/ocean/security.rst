@@ -12,4 +12,4 @@ it for the relevant package using
 
 If you are unsure which Ocean package is affected, or it affects multiple packages,
 please report the issue using
-https://github.com/dwavesystems/dwave-ocean-sdk/security/advisories/new
+`https://github.com/dwavesystems/dwave-ocean-sdk/security/advisories/new`_.
