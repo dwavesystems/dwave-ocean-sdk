@@ -486,14 +486,6 @@ Bibliography
     IEICE Technical Report, A Vol 62 Num 10 pages 658--665
     1979
 
-.. [Gei2026]
-    Geim, A. A., Koyluoglu, N. U., Evered, S. J., Sahay, R., Li, S. H., Xu, M.,
-    Bluvstein, D., Gjonbalaj, N. O., Maskara, N., Kalinowski, M., Manovitz, T.,
-    Verresen, R., Yelin, S. F., Feldmeier, J., Greiner, M., Vuletic, V., &
-    Lukin, M. D. (2026). Engineering quantum criticality and dynamics on an
-    analog-digital simulator (arXiv:2602.18555). arXiv.
-    `<https://doi.org/10.48550/arXiv.2602.18555>`_
-
 .. [Gey1991]
     Geyer, Charles J
     Markov Chain Monte Carlo Maximum Likelihood.
@@ -839,13 +831,6 @@ Bibliography
     "Predicting structured outputs."
     A Tutorial on Energy-Based Learning, MIT Press.
     2006.
-
-.. [Lee2026]
-    Lee, Y.-T., Kumaran, K., Pokharel, B., Scheie, A., Sarkis, C. L.,
-    Tennant, D. A., Humble, T., Schleife, A., Kandala, A., & Banerjee, A.
-    (2026). Benchmarking quantum simulation with neutron-scattering experiments
-    (arXiv:2603.15608). arXiv.
-    `<https://doi.org/10.48550/arXiv.2603.15608>`_
 
 .. [Ler2008]
     Le Roux, Nicolas and Bengio, Yoshua.
