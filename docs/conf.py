@@ -195,7 +195,18 @@ if os.environ.get('CI', False):
     subprocess.call('cd ../dwave-gate/; python dwave/gate/simulator/operation_generation.py', shell=True)
 
 autodoc_type_aliases = {
-    'numpy.typing.ArrayLike': 'numpy.typing.ArrayLike',
+    "ArrayLike": "numpy.typing.ArrayLike",
+    "np.typing.ArrayLike": "numpy.typing.ArrayLike",
+    "numpy.typing.ArrayLike": "numpy.typing.ArrayLike",
+    "ArraySymbolLike": "ArraySymbol | numpy.typing.ArrayLike",
+    "dwave.optimization.typing.ArraySymbolLike": "ArraySymbol | numpy.typing.ArrayLike",
+    "_BPPModel": "~dwave.optimization.model.Model",
+    "_CVRPModel": "~dwave.optimization.model.Model",
+    "_FSSModel": "~dwave.optimization.model.Model",
+    "_JSSModel": "~dwave.optimization.model.Model",
+    "_KnapsackModel": "~dwave.optimization.model.Model",
+    "_QAPModel": "~dwave.optimization.model.Model",
+    "_TSPModel": "~dwave.optimization.model.Model",
 }
 
 # -- Options for HTML output ----------------------------------------------
