@@ -46,6 +46,12 @@ Bibliography
     https://doi.org/10.1103/PhysRevA.92.052323
     arXiv:1503.04216v2
 
+.. [Ami2025]
+    Mohammad H. Amin et al.
+    "Blockchain with proof of quantum work."
+    *arXiv:2503.14462 [quant-ph]*. 18 Mar 2025.
+    https://doi.org/10.48550/arXiv.2503.14462
+
 .. [Arr2022]
     Federica Arrigoni, Willi Menapace, Marcel Seelbach Benkner, Elisa Ricci,
     and Vladislav Golyanik.
@@ -345,6 +351,13 @@ Bibliography
     IEEE Signal Processing Magazine, vol. 29, no. 6, pp. 141-142.
     Nov. 2012
 
+.. [Des2026]
+    Deshpande, R., Kheirkhah, M., Rich, C., Harris, R., Raymond, J., Hoskinson,
+    E., Sathe, P., Berkley, A. J., Paul, S., Barch, B., Lidar, D. A., Müller, M.,
+    Aeppli, G., King, A. D., & Amin, M. H. (2026). Analog-Digital Quantum
+    Computing with Quantum Annealing Processors. (arXiv:2603.15534). arXiv.
+    `<https://doi.org/10.48550/arXiv.2603.15534>`_
+
 .. [Dic2013]
     N. G. Dickson et al.
     “Thermally assisted quantum annealing of a 16-qubit problem.”
@@ -424,6 +437,11 @@ Bibliography
     D-Wave Technical Report, no. 14-1005A-D, 2017.
     https://www.dwavequantum.com/media/ivelyjij/14-1005a_d_wp_computational_power_consumption_and_speedup.pdf
 
+.. [Dwave9]
+    "Head-to-Head Comparison of Analog Quantum Simulations."
+    D-Wave White Paper Series, no. 14-1092A-A, 2026.
+    `<https://www.dwavequantum.com/media/ivelyjij/14-1005a_d_wp_computational_power_consumption_and_speedup.pdf>`_
+
 .. [Efr1982]
     B. Efron, (1982).
     "The Jackknife, the Bootstrap, and Other Resampling Plans."
@@ -443,6 +461,12 @@ Bibliography
     pp. 2475-2483
     2015
     doi: 10.1109/CVPR.2015.7298862.
+
+.. [Fey1982]
+    Richard P. Feynman.
+    "Simulating Physics with Computers."
+    *International Journal of Theoretical Physics* 21, 467--488 (1982).
+    https://doi.org/10.1007/BF02650179
 
 .. [Flo2017]
     Florian Neukart, Gabriele Compostella, Christian Seidel, David von Dollen,
@@ -1201,6 +1225,13 @@ Bibliography
     "Restricted Boltzmann Machines for Collaborative Filtering."
     The International Machine Learning Society.
     2007.
+
+.. [Sat2026]
+    Sathe, P., Heinsdorf, N., Kheirkhah, M., Deshpande, R., Altomare, F., Berkley,
+    A. J., Dehn, M., Harris, R., Hoskinson, E., Paul, S., Poulin-Lamarre, G.,
+    Raymond, J., Rich, C., Amin, M. H., Franz, M., & King, A. D. (2026). Measuring
+    higher-order bulk topology in a programmable quantum simulator (arXiv:2610.16046).
+    arXiv. `<https://doi.org/10.48550/arXiv.2610.16046>`_
 
 .. [Sce2017]
     Scellier, Benjamin and Bengio, Yoshua.

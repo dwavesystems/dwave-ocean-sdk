@@ -9,6 +9,7 @@ Get Started with Quantum Annealing
     :maxdepth: 1
 
     quantum_annealing_intro
+    gate_model_intro
     workflow
     classical_intro
     quantum_solvers_intro
@@ -28,6 +29,12 @@ Learn to submit problems directly to annealing quantum processing units
         :link-type: ref
 
         What quantum annealing is and how it works.
+
+    .. grid-item-card:: :ref:`qpu_gate_model_intro`
+        :link: qpu_gate_model_intro
+        :link-type: ref
+
+        The gate-model architecture for quantum computing.
 
     .. grid-item-card:: :ref:`qpu_workflow`
         :link: qpu_workflow
