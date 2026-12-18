@@ -260,7 +260,7 @@ workflows:
   version: 2
 
   test:
-    when: pipeline.trigger_source != "scheduled_pipeline"
+    when: pipeline.trigger.type != "schedule"
     jobs:
       - test-linux:
           name: test-linux-py<< matrix.python-version >>
