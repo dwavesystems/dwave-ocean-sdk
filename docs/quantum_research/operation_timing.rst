@@ -184,18 +184,11 @@ times for the actual execution on the QPU (repeated multicolor).
 
     Detail of QPU access time.
 
-The QPU access time also includes some overhead:
-
 .. math::
 
-    T  =   T_p + T_s + \Delta,
+    T  =   T_p + T_s
 
-where :math:`T_P` is the programming time, :math:`T_s` is the sampling time, and
-:math:`\Delta` is an initialization time spent in
-low-level operations, roughly 10-20 ms for |dwave_5kq| systems. Note that
-:math:`\Delta` is reported as *qpu_access_overhead_time* by SAPI and is not included
-in the *qpu_access_time* SAPI field that reports the QPU-usage time being
-:ref:`charged <qpu_qpu_usage_charges>`.
+where :math:`T_P` is the programming time and :math:`T_s` is the sampling time.
 
 The time for a single sample is further broken into anneal (the anneal
 proper; green), readout (read the sample from the QPU; red), and thermalization
@@ -223,6 +216,11 @@ where :ref:`parameter_qpu_readout_thermalization`,
 :ref:`parameter_qpu_reinitialize_state` are optional, user-specified parameters,
 and *annealing_overhead* is a constant that depends on whether
 :ref:`parameter_qpu_fast_anneal` is set to ``True``.
+
+Note that the time taken to execute a single QMI also includes some overhead,
+which is reported as *qpu_access_overhead_time* by SAPI, but is not included in
+the QPU access time that you are :ref:`charged <qpu_qpu_usage_charges>` for
+(*qpu_access_time*).
 
 .. [#]
     See descriptions of these components under
