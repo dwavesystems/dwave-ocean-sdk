@@ -10,7 +10,6 @@ Get Started with Quantum Annealing
 
     quantum_annealing_intro
     gate_model_intro
-    analog_digital_intro
     workflow
     classical_intro
     quantum_solvers_intro
@@ -36,12 +35,6 @@ Learn to submit problems directly to annealing quantum processing units
         :link-type: ref
 
         The gate-model architecture for quantum computing.
-
-    .. grid-item-card:: :ref:`qpu_adqc_intro`
-        :link: qpu_adqc_intro
-        :link-type: ref
-
-        What analog-digital quantum computing is and how it works.
 
     .. grid-item-card:: :ref:`qpu_workflow`
         :link: qpu_workflow

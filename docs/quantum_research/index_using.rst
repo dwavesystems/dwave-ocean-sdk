@@ -14,6 +14,7 @@ Using Annealing QPUs
     solver_parameters
     solver_configuration
     postprocessing
+    analog_digital_intro
     index_examples_advanced
 
 Guidance and best practices for annealing QPU usage.
@@ -56,6 +57,12 @@ Guidance and best practices for annealing QPU usage.
         :link-type: ref
 
         Overview of some postprocessing methods.
+
+    .. grid-item-card:: :ref:`qpu_adqc_intro`
+        :link: qpu_adqc_intro
+        :link-type: ref
+
+        Introduction to analog-digital quantum computing.
 
     .. grid-item-card:: :ref:`qpu_index_examples_advanced`
         :link: qpu_index_examples_advanced

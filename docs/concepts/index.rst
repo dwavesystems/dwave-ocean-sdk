@@ -54,6 +54,14 @@ Concepts and Terminology
         The |adv2_tm| quantum computer is |dwave_short|'s next-generation
         :term:`QPU`, after the :term:`Advantage` quantum computer.
 
+    analog-digital quantum computing
+    
+        |dwave_short|'s analog-digital quantum computing (ADQC) enables you to
+        choose each qubit's initial state, evolve the system for a chosen time under
+        a programmable XY Hamiltonian, and choose each qubit's readout basis.
+
+        For more information, see :ref:`qpu_adqc_intro`.
+
     anneal
     annealing
 
