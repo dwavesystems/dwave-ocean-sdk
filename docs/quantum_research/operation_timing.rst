@@ -188,7 +188,7 @@ The QPU access time also includes some overhead:
 
 .. math::
 
-    T  =   T_p +  \Delta +  T_s,
+    T  =   T_p + T_s + \Delta,
 
 where :math:`T_P` is the programming time, :math:`T_s` is the sampling time, and
 :math:`\Delta` (reported as *qpu_access_overhead_time* by SAPI and not included
@@ -208,14 +208,51 @@ the total sampling time reported.
 
 where :math:`R` is the number of reads, :math:`T_a` the single-sample annealing
 time, :math:`T_r` the single-sample readout time, and :math:`T_d` the
-single-sample delay time, which consists of the following optional
-components\ [#]_\ :
+single-sample delay time, which consists of the following components\ [#]_\ :
 
 .. math::
 
     T_d  = &readout\_thermalization \\
     &+ reduce\_intersample\_correlation \\
-    &+ reinitialize\_state.
+    &+ reinitialize\_state \\
+    &+ annealing_overhead
+
+where :ref:`parameter_qpu_readout_thermalization`,
+:ref:`parameter_qpu_reduce_intersample_correlation`, and
+:ref:`parameter_qpu_reinitialize_state` are optional, user-specified parameters,
+and annealing_overhead is a constant that depends on whether
+:ref:`parameter_qpu_fast_anneal` is set to ``True``. 
+
+>>> from dwave.system import DWaveSampler, EmbeddingComposite
+>>> sampler = EmbeddingComposite(DWaveSampler())
+>>> sampleset_standard_anneal = sampler.sample_ising({'a':1, 'b': -1},
+{('a', 'b'): 0.2}, num_reads=4, annealing_time=2)
+>>> print(sampleset_standard_anneal.info["timing"])   # doctest: +SKIP
+{'qpu_sampling_time': 210.16,
+ 'qpu_anneal_time_per_sample': 2.0,
+ 'qpu_readout_time_per_sample': 29.96,
+ 'qpu_access_time': 16170.53,
+ 'qpu_access_overhead_time': 893.47,
+ 'qpu_programming_time': 15960.37,
+ 'qpu_delay_time_per_sample': 20.58,
+ 'total_post_processing_time': 185.0,
+ 'post_processing_overhead_time': 185.0}
+>>> sampleset_fast_anneal = sampler.sample_ising({'a':0, 'b': 0},
+{('a', 'b'): 0.2}, num_reads=4, annealing_time=0.05, fast_anneal=True)
+>>> print(sampleset_standard_anneal.info["timing"])   # doctest: +SKIP
+{'qpu_sampling_time': 215.28,
+ 'qpu_anneal_time_per_sample': 0.05,
+ 'qpu_readout_time_per_sample': 33.17,
+ 'qpu_access_time': 16181.65,
+ 'qpu_access_overhead_time': 740.35,
+ 'qpu_programming_time': 15966.37,
+ 'qpu_delay_time_per_sample': 20.6,
+ 'total_post_processing_time': 158.0,
+ 'post_processing_overhead_time': 158.0}
+
+ On the QPU selected above, since :ref:`property_qpu_default_readout_thermalization`
+ is 0, *qpu_delay_time_per_sample* is `20.6\ \mu s` if :ref:`parameter_qpu_fast_anneal`
+ = ``True`` and `20.58\ \mu s` if ``False``.
 
 .. [#]
     See descriptions of these components under
@@ -681,7 +718,7 @@ of at least 0.01 :math:`\mu s`.\ [#]_
 
 .. [#]
     The time returned in the *qpu_delay_time_per_sample* field is equal to a
-    constant plus the user-specified value, *readout_thermalization*.
+    constant (annealing_overhead) plus the user-specified value, *readout_thermalization*.
 
 Timing Data Returned by ``dwave-cloud-client``
 ----------------------------------------------
