@@ -4,17 +4,16 @@
 What Is Analog-Digital Quantum Computing?
 =========================================
 
-Analog-digital quantum computing (ADQC) is used to study how a prepared
-quantum state evolves and tries to answer the question: *How does a quantum
-system evolve from a specified initial state?* That is, a quantum system is
-programmed to start in an excited state and evolve, exhibiting quantum dynamics
-such as oscillation, propagation, interference, and  localization. Being able to
-perform such quantum simulations---which are inherently analog---is close to
-Feynman's vision of simulating matter at the quantum level [Fey1982]_. To
-simulate such quantum evolution and the dynamics of quantum systems,
-|dwave_short|'s implementation of ADQC\ [#]_ combines programmable analog
-evolution with gate-based initialization and readout. The three steps of such an
-implementation are shown in :numref:`Figure %s <adqcPrepEvoMeas>`.
+In |dwave_short|'s implementation of analog-digital quantum computing (ADQC),
+you choose each qubit's initial state, evolve the system for a chosen time under
+a programmable XY Hamiltonian, and choose each qubit's readout basis. These
+measurements can reveal how excitations propagate and interfere, resolve a band
+structure, or determine a topological invariant. Being able to perform such
+quantum simulations---which are inherently analog---is close to Feynman's vision
+of simulating matter at the quantum level [Fey1982]_. To simulate such quantum
+evolution and the dynamics of quantum systems, |dwave_short| ADQC\ [#]_ combines
+programmable analog evolution with gate-based initialization and readout. The
+three steps of such an implementation are shown in :numref:`Figure %s <adqcPrepEvoMeas>`.
 
 .. figure:: ../_images/adqc_prep_evolve_measure.png
     :name: adqcPrepEvoMeas
@@ -25,14 +24,15 @@ implementation are shown in :numref:`Figure %s <adqcPrepEvoMeas>`.
 
     Three steps of |dwave_short| ADQC: 1) Digital Preparation: Initialize the
     quantum system in a desired state; 2) Analog Evolution: Evolve the system
-    under a programmed Hamiltonian; 3) Digital Detection: Measure the system in
-    an arbitrary basis. The illustrated XY Hamiltonian is an effective
-    description in the weak-coupling regime [Des2026]_.
+    under a programmed Hamiltonian; 3) Digital Detection: Measure each qubit in
+    a chosen basis. The illustrated XY Hamiltonian is an effective
+    description [Des2026]_.
 
 These three steps are implemented via the
 :ref:`multicolor-annealing feature <qpu_experimental_research_multicolor_annealing>`,
-wherein qubits initialize a quantum state, the programmed analog state evolves,
-and the resulting state is measured. Measurements along different axes---different
+wherein qubits are initialized in a chosen quantum state, the state undergoes
+analog evolution governed by programmed interactions, and the resulting state is
+measured. Measurements along different axes---different
 views of the quantum state---provide complementary information about the
 simulated system. During analog evolution, interactions among the qubits
 generate the simulated dynamics directly, without approximating the evolution
@@ -43,11 +43,15 @@ You control the simulated quantum evolution by programming the Hamiltonian's
 terms. Repeating the experiment for different evolution intervals provides
 snapshots of the simulated quantum evolution.
 
-.. [#] Because other types of ADQC have also been demonstrated in trapped-ion,
-    superconducting-circuit, and neutral-atom systems, herein, the term *AQDC*
-    refers to |dwave_short|'s specific implementation of AQDC, unless the term
-    |dwave_short| ADQC is required for clarity.
-
+.. [#] Other types of ADQC, such as interleaving multiple analog-evolution steps
+    with digital gates and using multi-qubit digital gates, have been explored
+    in theoretical and experimental work for specific applications and extend
+    beyond the capabilities of |dwave_short| ADQC. Thus, the term *AQDC* herein
+    refers only to |dwave_short|'s specific implementation of AQDC, which
+    supports programmable single-qubit gates before and after a single
+    analog-evolution step. If required for disambiguation, |dwave_short| ADQC is
+    used. 
+    
 What Can You Do with ADQC?
 ==========================
 
@@ -58,8 +62,7 @@ computers [Dwave9]_. Furthermore, |dwave_short| ADQC has been demonstrated on
 various applications such as the following:
 
 *   **How quantum states change over time.** Observe single-qubit oscillations
-    and the exchange of an excitation between interacting qubits---phenomena
-    known as Larmor precession and spin exchange.
+    and the exchange of an excitation between interacting qubits.
 
 *   **How excitations move and interfere.** Track an excitation as it moves
     through a programmed network. In a ring, each site is connected to its two
@@ -88,14 +91,15 @@ various applications such as the following:
         :align: center
         :alt: A magnetization heatmap versus detector delay and displacement,
             beside a ring of sites colored using the same red-to-blue scale.
-            Bands spread in opposite directions and form interference patterns.
+            Displacement wraps around the ring twice. Bands spread in opposite
+            directions and form interference patterns.
 
         Quantum-walk dynamics on a ring. **Left:** Magnetization as a function
-        of detector delay and displacement. The spreading bands and their
-        interference reveal coherent dynamics. **Right:** A single-time view
-        of the site magnetizations on the ring, using the same color scale.
-        Red and blue denote opposite signs of magnetization. See [Des2026]_ for
-        the related periodic-chain experiments.
+        of detector delay and displacement, which wraps around the ring twice.
+        The spreading bands and their interference reveal coherent dynamics.
+        **Right:** A single-time view of the site magnetizations on the ring,
+        using the same color scale. Red and blue denote opposite signs of
+        magnetization. See [Des2026]_ for the related periodic-chain experiments.
 
 *   **How disorder changes transport.** Study how irregularities in local
     energies affect the spread of excitations. In Anderson localization,
@@ -198,19 +202,6 @@ various applications such as the following:
     localization, this effect arises from the programmed pattern of couplings.
     Corner retention is a dynamical signature; the bulk topology is
     characterized by additional measurements in [Sat2026]_.
-
-Although the following applications have only been demonstrated with quantum
-annealing, ADQC's additional dynamical controls could be applied to related
-workflows:
-
-*   **Artificial intelligence and machine learning.** Quantum-assisted
-    generative models, including models that learn in discrete latent spaces,
-    have been trained with quantum sampling and used to generate molecular
-    candidates beyond the training data [Kho2018]_, [Vin2019]_, [Kun2026]_.
-
-*   **Quantum hashing and blockchain.** A prototype proof-of-quantum-work
-    blockchain has been demonstrated using quantum hashing operations; ADQC's
-    dynamical controls could be investigated for related protocols [Ami2025]_.
 
 Further Information
 ===================
