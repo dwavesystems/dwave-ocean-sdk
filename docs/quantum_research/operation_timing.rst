@@ -184,17 +184,12 @@ times for the actual execution on the QPU (repeated multicolor).
 
     Detail of QPU access time.
 
-The QPU access time also includes some overhead:
-
 .. math::
 
-    T  =   T_p +  \Delta +  T_s,
+    T  =   T_p + T_s
 
-where :math:`T_P` is the programming time, :math:`T_s` is the sampling time, and
-:math:`\Delta` (reported as *qpu_access_overhead_time* by SAPI and not included
-in the *qpu_access_time* SAPI field that reports the QPU-usage time being
-:ref:`charged <qpu_qpu_usage_charges>`) is an initialization time spent in
-low-level operations, roughly 10-20 ms for |dwave_5kq| systems.
+where :math:`T` is the QPU access time (reported as *qpu_access_time* in SAPI),
+:math:`T_P` is the programming time and :math:`T_s` is the sampling time.
 
 The time for a single sample is further broken into anneal (the anneal
 proper; green), readout (read the sample from the QPU; red), and thermalization
@@ -208,14 +203,26 @@ the total sampling time reported.
 
 where :math:`R` is the number of reads, :math:`T_a` the single-sample annealing
 time, :math:`T_r` the single-sample readout time, and :math:`T_d` the
-single-sample delay time, which consists of the following optional
-components\ [#]_\ :
+single-sample delay time, which consists of the following components\ [#]_\ :
 
 .. math::
 
     T_d  = &readout\_thermalization \\
     &+ reduce\_intersample\_correlation \\
-    &+ reinitialize\_state.
+    &+ reinitialize\_state \\
+    &+ annealing\_overhead
+
+where :ref:`parameter_qpu_readout_thermalization`,
+:ref:`parameter_qpu_reduce_intersample_correlation`, and
+:ref:`parameter_qpu_reinitialize_state` are optional, user-specified parameters,
+and *annealing_overhead* is a value that varies slightly between standard and
+fast anneal protocols.
+
+.. note::
+    The time taken to execute a single QMI also includes some overhead,
+    which is reported as *qpu_access_overhead_time* by SAPI, but is not included in
+    the QPU access time that you are :ref:`charged <qpu_qpu_usage_charges>` for
+    (*qpu_access_time*).
 
 .. [#]
     See descriptions of these components under
@@ -681,7 +688,7 @@ of at least 0.01 :math:`\mu s`.\ [#]_
 
 .. [#]
     The time returned in the *qpu_delay_time_per_sample* field is equal to a
-    constant plus the user-specified value, *readout_thermalization*.
+    constant (*annealing_overhead*) plus the user-specified values.
 
 Timing Data Returned by ``dwave-cloud-client``
 ----------------------------------------------
@@ -873,17 +880,13 @@ see the :ref:`qpu_solver_parameters` section.
     increasing length of the anneal schedule.
 *   :ref:`parameter_qpu_reinitialize_state`---Used in reverse annealing. When
     ``True`` (the default setting), reinitializes the initial qubit state for
-    every anneal-readout cycle, adding between 100 and 600 microseconds to
-    :math:`T_d`, *qpu_delay_time_per_sample*. When ``False``, adds approximately
-    10 microseconds to :math:`T_d`.\ [#]_
+    every anneal-readout cycle. To view the exact time that this parameter
+    adds to your problem, use :ref:`property_qpu_problem_timing_data`.
 
 .. note::
     Depending on the parameters chosen for a QMI, QPU access time may be a large
     or small fraction of service time. E.g., a QMI requesting a single sample
     with short :ref:`parameter_qpu_annealing_time` would see programming time as
     a large fraction of service time and QPU access time as a small fraction.
-
-.. [#]
-    Amount of time varies by system.
 
 
