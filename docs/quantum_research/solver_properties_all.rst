@@ -221,7 +221,7 @@ default_readout_thermalization
 ==============================
 
 Default time, in microseconds |anneal_time_display_granularity|, that the
-system waits after each state is read from the QPU for it to cool back to base
+system waits prior to each anneal for the QPU to cool back to base
 temperature. This value contributes to the *qpu_delay_time_per_sample* field,
 which is returned by SAPI with the problem solutions.
 
@@ -721,7 +721,7 @@ readout_thermalization_range
 ============================
 
 Range of time, in microseconds |anneal_time_display_granularity|, possible for
-the system to wait after each state is read from the QPU for it to cool back to
+the system to wait prior to each anneal for the QPU to cool back to
 base temperature. This value contributes to the *qpu_delay_time_per_sample*
 field, which is returned by SAPI with the problem solutions.
 
