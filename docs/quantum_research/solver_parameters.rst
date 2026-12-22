@@ -1065,9 +1065,8 @@ readout_thermalization
 ======================
 
 Sets the time, in microseconds |anneal_time_parameter_granularity|, to wait
-after each state is read from the QPU for it to cool back to base temperature
-(i.e., post-readout thermalization time). This value contributes to the
-*qpu_delay_time_per_sample* time returned by SAPI in the
+prior to each anneal for the QPU to cool back to base temperature. This value
+contributes to the *qpu_delay_time_per_sample* time returned by SAPI in the
 :ref:`timing <qpu_sapi_qpu_timing>` structure. Supported values are positive
 floating-point numbers.
 
