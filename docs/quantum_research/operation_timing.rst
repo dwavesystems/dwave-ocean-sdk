@@ -188,7 +188,8 @@ times for the actual execution on the QPU (repeated multicolor).
 
     T  =   T_p + T_s
 
-where :math:`T_P` is the programming time and :math:`T_s` is the sampling time.
+where :math:`T` is the QPU access time (reported as *qpu_access_time* in SAPI),
+:math:`T_P` is the programming time and :math:`T_s` is the sampling time.
 
 The time for a single sample is further broken into anneal (the anneal
 proper; green), readout (read the sample from the QPU; red), and thermalization
@@ -214,13 +215,14 @@ single-sample delay time, which consists of the following components\ [#]_\ :
 where :ref:`parameter_qpu_readout_thermalization`,
 :ref:`parameter_qpu_reduce_intersample_correlation`, and
 :ref:`parameter_qpu_reinitialize_state` are optional, user-specified parameters,
-and *annealing_overhead* is a constant that depends on whether
-:ref:`parameter_qpu_fast_anneal` is set to ``True``.
+and *annealing_overhead* is a value that varies slightly between standard and
+fast anneal protocols.
 
-Note that the time taken to execute a single QMI also includes some overhead,
-which is reported as *qpu_access_overhead_time* by SAPI, but is not included in
-the QPU access time that you are :ref:`charged <qpu_qpu_usage_charges>` for
-(*qpu_access_time*).
+.. note::
+    The time taken to execute a single QMI also includes some overhead,
+    which is reported as *qpu_access_overhead_time* by SAPI, but is not included in
+    the QPU access time that you are :ref:`charged <qpu_qpu_usage_charges>` for
+    (*qpu_access_time*).
 
 .. [#]
     See descriptions of these components under
@@ -686,7 +688,7 @@ of at least 0.01 :math:`\mu s`.\ [#]_
 
 .. [#]
     The time returned in the *qpu_delay_time_per_sample* field is equal to a
-    constant (*annealing_overhead*) plus the user-specified value, *readout_thermalization*.
+    constant (*annealing_overhead*) plus the user-specified values.
 
 Timing Data Returned by ``dwave-cloud-client``
 ----------------------------------------------
@@ -886,8 +888,5 @@ see the :ref:`qpu_solver_parameters` section.
     or small fraction of service time. E.g., a QMI requesting a single sample
     with short :ref:`parameter_qpu_annealing_time` would see programming time as
     a large fraction of service time and QPU access time as a small fraction.
-
-.. [#]
-    Amount of time varies by system.
 
 
