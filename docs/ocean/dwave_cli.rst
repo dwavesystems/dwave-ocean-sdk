@@ -13,7 +13,7 @@ communicate with |cloud|_ service's compute resources, interact with your
 |cloud| service's account, and other useful actions.
 
 Run :code:`dwave --help` for information on all the CLI options.\ [#]_  For
-**SDK version 6.7.0** the CLI provided the following commands and options (see
+**SDK versions >= 9.5** the CLI provided the following commands and options (see
 the output in your installation for the latest):
 
 .. code-block:: bash
@@ -34,10 +34,12 @@ the output in your installation for the latest):
 
     Commands:
       auth     Authorize Leap access and fetch Leap/Solver API tokens.
+      cache    Interact with Ocean cache.
       config   Create, update or inspect cloud client configuration file(s).
       install  Install optional non-open-source Ocean packages.
       leap     Interact with Leap API.
-      ping     Ping the QPU by submitting a single-qubit problem.
+      ping     Ping a solver by submitting a single-qubit problem.
+      region   Get available regions.
       sample   Submit Ising-formulated problem and return samples.
       setup    Setup optional Ocean packages and configuration file(s).
       solvers  Get solver details.
@@ -111,7 +113,7 @@ configures your environment.
 
 The output shown below includes the interactive prompts and placeholder replies
 for a full setup. The :code:`--auth` authorizes Ocean to
-:ref:`access your Leap account <cli_example_auth_leap>` to fetch your SPI token.
+:ref:`access your Leap account <cli_example_auth_leap>` to fetch your SAPI token.
 
 .. cli_example_setup_start
 
@@ -123,18 +125,10 @@ for a full setup. The :code:`--auth` authorizes Ocean to
 
     Do you want to select non-open-source packages to install (y/n)? [y]: ↵
 
-    D-Wave Drivers
-    These drivers enable some automated performance-tuning features.
-    This package is available under the 'D-Wave EULA' license.
-    The terms of the license are available online: https://docs.ocean.dwavesys.com/eula
-    Install (y/n)? [y]: ↵
-    Installing: D-Wave Drivers
-    Successfully installed D-Wave Drivers.
-
     D-Wave Problem Inspector
     This tool visualizes problems submitted to the quantum computer and the results returned.
-    This package is available under the 'D-Wave EULA' license.
-    The terms of the license are available online: https://docs.ocean.dwavesys.com/eula
+    This package is available under the D-Wave EULA license.
+    The terms of the license are available online: https://docs.dwavequantum.com/en/latest/licenses.html
     Install (y/n)? [y]: ↵
     Installing: D-Wave Problem Inspector
     Successfully installed D-Wave Problem Inspector.
@@ -173,7 +167,6 @@ enabled Ocean's :ref:`Leap access <cli_example_auth_leap>`.
 
     Creating new configuration file: /home/jane/.config/dwave/dwave.conf
     Updating existing profile: defaults
-    Access token expired (or expires soon), refreshing it.
     Fetched SAPI token for project 'ABC' (ABC) from Leap API.
     Configuration saved.
 
@@ -195,7 +188,7 @@ The example below, for a Bash Unix shell, pings only QPU solvers.
 
     $ dwave ping --client qpu
     Using endpoint: https://cloud.dwavesys.com/sapi
-    Using solver: DW_2000Q_6
+    Using solver: Advantage2_system1
     Submitted problem ID: 34f773f7-77dc-7fa5-a7d5-7e397d90fc4a
 
     Wall clock time:
@@ -228,21 +221,24 @@ resources are currently available to your account.
 
 .. code-block:: bash
 
-    $ dwave solvers  --list --all
-    DW_2000Q_6
-    hybrid_binary_quadratic_model_version2
-    hybrid_discrete_quadratic_model_version1
-    Advantage_system4.1
+    $ dwave solvers --list --all
+    stride_hybrid_solver
+    hybrid_binary_quadratic_model
+    hybrid_discrete_quadratic_model
+    hybrid_constrained_quadratic_model
+    Advantage_system6
+    Advantage2_system1
 
 .. cli_example_solvers_end
 
 The example below lists which |cloud| service compute resources are currently
-available to your account in a particular region (Europe).
+available to your account in a particular region (North America East).
 
 .. code-block:: bash
 
-    $ dwave solvers --region eu-central-1 --list --all
-    Advantage_system5.1
+    $ dwave solvers --region na-east-1 --list --all
+    Advantage2_system4
+    Advantage2_research2
 
 
 .. [#] Below are some examples of using the :code:`--help` option to see
@@ -263,10 +259,11 @@ available to your account in a particular region (Europe).
 
             Commands:
                 auth     Authorize Leap access and fetch Leap/Solver API tokens.
+                cache    Interact with Ocean cache.
                 config   Create, update or inspect cloud client configuration file(s).
                 install  Install optional non-open-source Ocean packages.
                 leap     Interact with Leap API.
-                ping     Ping the QPU by submitting a single-qubit problem.
+                ping     Ping a solver by submitting a single-qubit problem.
                 ... <Snipped here due to length>
 
     *   See help on a particular CLI command::
@@ -283,6 +280,7 @@ available to your account in a particular region (Europe).
                 get      Fetch Leap API token.
                 login    Authorize Ocean to access Leap API on user's behalf.
                 refresh  Refresh Leap API access token.
+                revoke   Revoke access and/or refresh token(s) for Leap API.
 
     *   See the options available to a particular CLI command::
 
@@ -296,4 +294,6 @@ available to your account in a particular region (Europe).
                 -f, --config-file FILE  Configuration file path
                 --oob                   Run OAuth 2.0 Authorization Code flow out-of-band,
                                         without the use of locally hosted redirect URL.
+                --skip-valid            Skip authorization if access token is valid, or it
+                                        can be refreshed.
                 --help                  Show this message and exit.
