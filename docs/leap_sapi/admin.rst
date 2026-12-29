@@ -1187,6 +1187,11 @@ Cancelled problems do not use any solver-access time.
 Generating Solver Usage Reports
 ===============================
 
+The **Reporting** tab in a project or organization is displayed only if there is
+solver usage (i.e., problems have been submitted) for said project or organization.
+To configure and generate solver usage reports, go to this tab and specify the
+desired filter fields.
+
 Reports on solver usage contain statistics that characterize how your projects
 and individuals use solver time in a project over a period of time. These
 statistics are organized into the following categories:
@@ -1210,10 +1215,7 @@ statistics are organized into the following categories:
 
 The statistics are exported as either an `XLSX` and `CSV` file. See the
 spreadsheet column headings for the exact statistics. On the **Reporting** tab,
-you specify filters for the statistics.
-
-To configure and generate solver usage reports, go to the **Reporting** tab and
-specify the desired filter fields.
+specify filters for the statistics. 
 
 .. tip::
     *   To get all values for a field, leave it blank. For example, to generate
