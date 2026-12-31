@@ -21,10 +21,10 @@ in :numref:`Figure %s <adqcPrepEvoMeas>`.
         is digital detection.
 
     Three steps of |dwave_short| ADQC: 1) Digital Preparation: Initialize the
-    quantum system in a desired state; 2) Analog Evolution: Evolve the system
-    under a programmed Hamiltonian; 3) Digital Detection: Measure each qubit in
-    a chosen basis. The illustrated XY Hamiltonian is an effective
-    description of the analog evolution [Des2026]_.
+    quantum system in a desired state. 2) Analog Evolution: Evolve the system
+    under a programmed Hamiltonian; the XY Hamiltonian shown in the figure is an
+    effective description of the analog evolution [Des2026]_. 3) Digital
+    Detection: Measure each qubit in a chosen basis.
 
 These three steps are implemented via the
 :ref:`multicolor-annealing feature <qpu_experimental_research_multicolor_annealing>`,
