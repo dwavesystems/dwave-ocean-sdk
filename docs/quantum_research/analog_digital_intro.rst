@@ -24,7 +24,7 @@ in :numref:`Figure %s <adqcPrepEvoMeas>`.
     quantum system in a desired state; 2) Analog Evolution: Evolve the system
     under a programmed Hamiltonian; 3) Digital Detection: Measure each qubit in
     a chosen basis. The illustrated XY Hamiltonian is an effective
-    description [Des2026]_.
+    description of the analog evolution [Des2026]_.
 
 These three steps are implemented via the
 :ref:`multicolor-annealing feature <qpu_experimental_research_multicolor_annealing>`,
@@ -98,12 +98,15 @@ implying continuous measurement during a run.
         Displacement wraps around the ring twice. Bands spread in opposite
         directions and form interference patterns.
 
-    Quantum-walk dynamics on a ring. **Left:** Magnetization as a function
-    of detector delay and displacement, which wraps around the ring twice.
-    The spreading bands and their interference reveal coherent dynamics.
-    **Right:** A single-time view of the site magnetizations on the ring,
-    using the same color scale. Red and blue denote opposite signs of
-    magnetization. See [Des2026]_ for the related periodic-chain experiments.
+    Quantum-walk dynamics on a 48-qubit ring. **Left:** Magnetization as a function
+    of detector delay and displacement, which wraps around the ring twice (e.g.,
+    displacements 48, 0, -48 all reference the same qubit on the far right of
+    the ring in the right panel). The spreading bands and their interference
+    reveal coherent dynamics. **Right:** A single-time view of the site
+    magnetizations on the ring for a detector delay of 3.5 ns (as indicated by
+    the vertical black line in the left panel), using the same color scale. Red
+    and blue denote opposite signs of magnetization. See [Des2026]_ for the
+    related periodic-chain experiments.
 
 How Disorder Changes Transport
 ------------------------------
